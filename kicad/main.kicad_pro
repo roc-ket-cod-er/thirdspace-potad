@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.4,
-          "width": 1.2
+          "height": 0.85,
+          "width": 0.2
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -767,7 +767,7 @@
         "uuid": "cc499d34-9113-4085-abff-1245a2362c00"
       }
     ],
-    "used_designators": "J3,J5-6,L2,BT1,red1,D4,C30-37,C45-49,C53-54,C56-57,#PWR14,#PWR16,#PWR85-89,#PWR98-102,#PWR126-128,#PWR133-137,#PWR164-198,#PWR200,#PWR223-253,R32-35,R37-38,R41-42,R44,R46,R48,U2-3,U9-10,U15",
+    "used_designators": "J3,J5-6,L2,BT1,red1,D4,C30-37,C45-49,C53-54,C56-57,C114-123,#PWR14,#PWR16,#PWR85-89,#PWR98-102,#PWR126-128,#PWR133-137,#PWR164-198,#PWR200,#PWR223-253,#PWR285-305,R32-35,R37-38,R41-42,R44,R46,R48,U2-3,U9-10,U15",
     "variants": []
   },
   "sheets": [

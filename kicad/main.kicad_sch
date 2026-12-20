@@ -35533,6 +35533,12 @@
 		(uuid "1ac3e303-a150-46c9-9d4a-8b0e579f4cb7")
 	)
 	(junction
+		(at 758.19 811.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bcab076-d441-4107-a991-7e687fb77ad4")
+	)
+	(junction
 		(at 1104.9 941.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -35639,6 +35645,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24a5d0eb-49f8-4a9d-8872-ba2b976cb24c")
+	)
+	(junction
+		(at 765.81 826.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2551279e-a563-456d-bf6c-f89fced2f927")
 	)
 	(junction
 		(at 689.61 787.4)
@@ -36127,6 +36139,18 @@
 		(uuid "60a7a993-c3b7-4d04-a413-042964aee128")
 	)
 	(junction
+		(at 758.19 826.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60e9a8e1-29d4-415c-adbc-405b759b6563")
+	)
+	(junction
+		(at 773.43 811.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "611c1abe-144c-4c85-bf6f-5ae626b35e62")
+	)
+	(junction
 		(at 1069.34 961.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -36193,10 +36217,22 @@
 		(uuid "6c0acac9-42fc-4d44-a877-d9d76d0ec2bf")
 	)
 	(junction
+		(at 773.43 816.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c460988-55ed-4174-a927-6f807bdeb02b")
+	)
+	(junction
 		(at 1069.34 948.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6dc92e6e-e37f-4785-bbda-1cfbc2d706d7")
+	)
+	(junction
+		(at 758.19 816.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e13ee93-e73b-443e-95fd-ca17cd09a6ac")
 	)
 	(junction
 		(at 838.2 1043.94)
@@ -36685,6 +36721,12 @@
 		(uuid "a82170b8-e68e-4165-a2ad-3424d289421b")
 	)
 	(junction
+		(at 765.81 811.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a86abfb4-2ffb-480c-afaf-fcb8b94f3a07")
+	)
+	(junction
 		(at 341.63 892.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -36713,6 +36755,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b112ddc8-4308-4d6c-bc5a-0713062bc2b1")
+	)
+	(junction
+		(at 765.81 816.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b163ec5b-e8d6-42f3-b4dc-a75f9004ea17")
 	)
 	(junction
 		(at 1101.09 1113.79)
@@ -36853,6 +36901,12 @@
 		(uuid "c30db742-14d4-4cc9-ae71-a6b69f06b3eb")
 	)
 	(junction
+		(at 758.19 821.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c396dc9b-88ee-47d9-b875-18f0fce30877")
+	)
+	(junction
 		(at 1087.12 784.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -36979,6 +37033,12 @@
 		(uuid "d25fb036-d4ed-43ba-a9c3-f06161da64a6")
 	)
 	(junction
+		(at 770.89 864.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3098d53-5ffe-4ce0-b50a-d34b41b96a1e")
+	)
+	(junction
 		(at 463.55 819.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -37007,6 +37067,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6b95d26-8434-49f3-8f86-2cc08b6e8277")
+	)
+	(junction
+		(at 765.81 806.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7797031-1c99-46cb-85e1-43f7c09ae35b")
 	)
 	(junction
 		(at 843.28 1043.94)
@@ -37261,6 +37327,12 @@
 		(uuid "f2180a73-7b64-40c4-aefb-9fd38599ff37")
 	)
 	(junction
+		(at 773.43 821.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f229ad45-94ae-4e5b-ad2f-bfc296824bf8")
+	)
+	(junction
 		(at 1080.77 1062.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -37315,6 +37387,12 @@
 		(uuid "f58cd134-34a9-4f5d-9614-40ff86fd677c")
 	)
 	(junction
+		(at 773.43 826.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5e11dc7-2ba8-47f8-ba45-a563370471b7")
+	)
+	(junction
 		(at 1074.42 941.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -37355,6 +37433,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd0456ea-a51c-4039-b95f-b01a1bb3178a")
+	)
+	(junction
+		(at 765.81 821.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdd3a54e-5d9b-4eb7-8265-50a19563ccf1")
 	)
 	(junction
 		(at 1065.53 1111.25)
@@ -38923,6 +39007,16 @@
 	)
 	(wire
 		(pts
+			(xy 765.81 821.69) (xy 765.81 826.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1534c871-eb52-4def-b372-d5275375796e")
+	)
+	(wire
+		(pts
 			(xy 435.61 862.33) (xy 435.61 872.49)
 		)
 		(stroke
@@ -40070,6 +40164,16 @@
 			(type default)
 		)
 		(uuid "2af1892c-2048-470f-b785-1c477e98f6d9")
+	)
+	(wire
+		(pts
+			(xy 765.81 806.45) (xy 765.81 811.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b22ca9e-1c4f-48b6-b11c-51e588b2d95d")
 	)
 	(wire
 		(pts
@@ -42383,6 +42487,16 @@
 	)
 	(wire
 		(pts
+			(xy 773.43 811.53) (xy 773.43 816.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58b31812-336e-44b8-a655-26adb59422e7")
+	)
+	(wire
+		(pts
 			(xy 692.15 849.63) (xy 684.53 849.63)
 		)
 		(stroke
@@ -42850,6 +42964,16 @@
 			(type default)
 		)
 		(uuid "62430a53-d14a-41ca-b91d-db60bfbb0cd2")
+	)
+	(wire
+		(pts
+			(xy 765.81 816.61) (xy 765.81 821.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "626a4c2b-3b33-4c2f-b386-cb650c855bf6")
 	)
 	(wire
 		(pts
@@ -43333,6 +43457,16 @@
 	)
 	(wire
 		(pts
+			(xy 770.89 864.87) (xy 754.38 864.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b12be00-883f-446f-a7a3-3fe91d402152")
+	)
+	(wire
+		(pts
 			(xy 692.15 817.88) (xy 692.15 816.61)
 		)
 		(stroke
@@ -43640,6 +43774,16 @@
 			(type default)
 		)
 		(uuid "714481f6-a8ae-4515-a2ea-a3f53b417146")
+	)
+	(wire
+		(pts
+			(xy 773.43 816.61) (xy 773.43 821.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "715e7113-26c0-45eb-8e0c-3e8ff647f059")
 	)
 	(wire
 		(pts
@@ -44150,6 +44294,16 @@
 			(type default)
 		)
 		(uuid "7b1cf674-ec3f-49ce-8cb9-d1a3f4de30bf")
+	)
+	(wire
+		(pts
+			(xy 770.89 864.87) (xy 770.89 866.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b3dae2f-0286-4bce-a25c-7f4e4ab1f2f8")
 	)
 	(wire
 		(pts
@@ -45633,6 +45787,16 @@
 	)
 	(wire
 		(pts
+			(xy 758.19 816.61) (xy 758.19 821.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96fe7f64-dcb5-464a-b44d-52a35fbbb22a")
+	)
+	(wire
+		(pts
 			(xy 829.31 1155.7) (xy 858.52 1155.7)
 		)
 		(stroke
@@ -46473,6 +46637,16 @@
 	)
 	(wire
 		(pts
+			(xy 758.19 811.53) (xy 758.19 816.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8969c9b-0442-4ea7-9a36-59ab447502a8")
+	)
+	(wire
+		(pts
 			(xy 745.49 1028.7) (xy 858.52 1028.7)
 		)
 		(stroke
@@ -46570,6 +46744,16 @@
 			(type default)
 		)
 		(uuid "aa8760d7-5549-4b50-b5ff-fdd43bb6dd0d")
+	)
+	(wire
+		(pts
+			(xy 758.19 806.45) (xy 758.19 811.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa983a59-8206-4231-ae6a-39159d0a9beb")
 	)
 	(wire
 		(pts
@@ -48183,6 +48367,16 @@
 	)
 	(wire
 		(pts
+			(xy 765.81 811.53) (xy 765.81 816.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb7be7e7-e512-4944-bbfd-808ac66a74a3")
+	)
+	(wire
+		(pts
 			(xy 452.12 800.1) (xy 452.12 786.13)
 		)
 		(stroke
@@ -49053,6 +49247,16 @@
 	)
 	(wire
 		(pts
+			(xy 758.19 821.69) (xy 758.19 826.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de497c88-ec72-4de1-be94-ab18acfe0e21")
+	)
+	(wire
+		(pts
 			(xy 692.15 845.82) (xy 692.15 844.55)
 		)
 		(stroke
@@ -49080,6 +49284,16 @@
 			(type solid)
 		)
 		(uuid "de9ef573-93a2-441c-b134-6bdce542e17b")
+	)
+	(wire
+		(pts
+			(xy 773.43 821.69) (xy 773.43 826.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "def8a5ca-d365-486f-9784-d5ab1ca1a4e9")
 	)
 	(wire
 		(pts
@@ -49903,6 +50117,16 @@
 	)
 	(wire
 		(pts
+			(xy 773.43 806.45) (xy 773.43 811.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f365527a-bd66-428c-943f-607717555b65")
+	)
+	(wire
+		(pts
 			(xy 758.19 1099.82) (xy 758.19 1104.9)
 		)
 		(stroke
@@ -50480,6 +50704,16 @@
 			(type default)
 		)
 		(uuid "ff05f28e-fbb0-4c3d-af94-46be23687d0a")
+	)
+	(wire
+		(pts
+			(xy 774.7 864.87) (xy 770.89 864.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff260ed6-6067-4b55-8952-284f422ff201")
 	)
 	(wire
 		(pts
@@ -57026,6 +57260,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 739.14 816.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05c17c5e-e50d-496d-96ae-8fea2c2c3445")
+		(property "Reference" "#PWR0249"
+			(at 739.14 820.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 739.14 811.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 739.14 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 739.14 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 739.14 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8caedea3-46b6-45ad-bdf9-dbb88d3bb513")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0249")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 1078.23 1092.2 0)
 		(unit 1)
@@ -59170,6 +59481,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 713.74 908.05 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f081bbd-81b0-46c0-8e94-d32e63e8f790")
+		(property "Reference" "#PWR0293"
+			(at 713.74 904.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 713.74 913.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 713.74 908.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 713.74 908.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 713.74 908.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d897bdd-3dc5-46da-8627-aadda988c0a7")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0293")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:XF2-40?-RARBT")
 		(at 476.25 778.51 0)
 		(unit 3)
@@ -60465,6 +60853,87 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 769.62 811.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12a59ab5-4fda-4683-b7fc-e1373f84d28a")
+		(property "Reference" "C120"
+			(at 771.906 812.546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 768.3501 815.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 773.43 810.5648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 769.62 811.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 769.62 811.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4898954-89b8-497a-8b30-b344b71b70e5")
+		)
+		(pin "2"
+			(uuid "101ea508-9cb9-4dff-bb04-bacfee9a7643")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C120")
 					(unit 1)
 				)
 			)
@@ -64548,6 +65017,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 872.49 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1f252ee2-ec2f-4742-accc-9b4ab25556e8")
+		(property "Reference" "#PWR0292"
+			(at 702.31 872.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 693.42 872.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 872.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 872.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 872.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19057ca2-a0c6-44e9-bd16-4a44e40c31fa")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0292")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:FIDUCIAL{dblquote}{dblquote}")
 		(at 588.01 920.75 0)
 		(unit 1)
@@ -65024,6 +65570,87 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR0188")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 762 826.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "222be2be-bf27-4cc1-ba69-2f8d9901647b")
+		(property "Reference" "C118"
+			(at 764.286 827.786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 760.7301 830.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 765.81 825.8048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 762 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f60cb2a-c497-4d96-b14c-a6548c3f09c1")
+		)
+		(pin "2"
+			(uuid "b88adf1d-1506-45a9-8556-f1cf632c9155")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C118")
 					(unit 1)
 				)
 			)
@@ -67098,6 +67725,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 864.87 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2cd7682c-c78d-46d7-a5bf-2de6a97b940d")
+		(property "Reference" "#PWR0296"
+			(at 702.31 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.25v"
+			(at 694.69 864.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35203ea6-061b-4c96-874a-3506528ee58c")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0296")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:XF2-40?-RARBT")
 		(at 476.25 801.37 0)
 		(unit 11)
@@ -68036,6 +68742,87 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 762 816.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30ea819d-5253-4186-a9ab-a0ff7665515c")
+		(property "Reference" "C116"
+			(at 764.286 817.626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 760.7301 820.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 765.81 815.6448 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 762 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c45b4619-614e-48a2-af4b-0fdb0b6333a7")
+		)
+		(pin "2"
+			(uuid "8bda92eb-4f03-4878-9794-db3462e003e8")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C116")
 					(unit 1)
 				)
 			)
@@ -70488,6 +71275,84 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 773.43 826.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b48f8ff-4563-4c61-a96b-67ee2eeff4c4")
+		(property "Reference" "#PWR0305"
+			(at 773.43 833.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 773.43 831.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 773.43 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 773.43 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 773.43 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "167fa0f2-d82e-4757-8c17-8c57d9be6b96")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0305")
 					(unit 1)
 				)
 			)
@@ -75148,6 +76013,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 762 821.69 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50e73a91-d6b8-4b6f-82e0-022068c4753f")
+		(property "Reference" "C117"
+			(at 764.286 822.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 760.7301 825.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 765.81 820.7248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 821.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 762 821.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a64e98f6-248a-4e51-9ec1-387634a94203")
+		)
+		(pin "2"
+			(uuid "54448408-72db-4c03-be1a-629e5ebaeb7e")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:SOLDERJUMPER")
 		(at 547.37 908.05 270)
 		(unit 1)
@@ -75315,6 +76261,87 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 769.62 826.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51f875cd-80e8-44c8-a670-cff0f65c84ce")
+		(property "Reference" "C123"
+			(at 771.906 827.786 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 768.3501 830.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 773.43 825.8048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 769.62 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 769.62 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77c0b72e-e05a-44f0-911a-2406765849fe")
+		)
+		(pin "2"
+			(uuid "d55fb933-8ba3-4496-9b96-8fabbec0bbe7")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C123")
 					(unit 1)
 				)
 			)
@@ -77982,6 +79009,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 859.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c92b064-d044-4a87-8770-367c4f2314d1")
+		(property "Reference" "#PWR0289"
+			(at 702.31 859.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 693.42 859.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 859.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 859.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 859.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "224f9173-2ef3-4f40-a2ab-889479795c63")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0289")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDA")
 		(at 697.23 1167.13 0)
 		(unit 1)
@@ -78648,6 +79752,84 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR0269")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 736.6 816.61 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5fb6150a-10af-40d1-88ed-073951865968")
+		(property "Reference" "#PWR0301"
+			(at 736.6 810.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 736.6 811.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 736.6 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 736.6 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 736.6 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5534fadb-2278-4134-9ed1-c44e77d379c3")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0301")
 					(unit 1)
 				)
 			)
@@ -81777,6 +82959,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 769.62 816.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b6a0dc4-f7b8-4f3d-a85d-a45287473a75")
+		(property "Reference" "C121"
+			(at 771.906 817.626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 768.3501 820.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 773.43 815.6448 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 769.62 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 769.62 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eeb778a1-440b-4890-963c-63919a4692eb")
+		)
+		(pin "2"
+			(uuid "c5dc41ce-6183-45f3-b0ea-f96beda7081c")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:LED0805_NOOUTLINE")
 		(at 369.57 943.61 270)
 		(unit 1)
@@ -82937,6 +84200,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 774.7 864.87 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f50d59a-143d-4e67-9dca-a0ad339b8318")
+		(property "Reference" "#PWR0246"
+			(at 770.89 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.8v"
+			(at 778.51 864.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 774.7 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 774.7 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 774.7 864.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "232667ea-c98e-40e3-8127-31db8a9c76ce")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0246")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 708.66 792.48 90)
 		(unit 1)
@@ -83170,6 +84512,87 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 762 811.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7099ecef-8a69-4ea7-beeb-48087552af8b")
+		(property "Reference" "C125"
+			(at 764.286 812.546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 760.7301 815.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 765.81 810.5648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 811.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 762 811.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7ad536d-f508-4404-90c9-7673c4db3908")
+		)
+		(pin "2"
+			(uuid "726fb68e-99fd-44ae-ba4e-155623431abc")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C125")
 					(unit 1)
 				)
 			)
@@ -85771,6 +87194,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 762 806.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e82468a-d59e-43ce-80d2-1bcc2fac7733")
+		(property "Reference" "C124"
+			(at 764.286 807.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 760.7301 810.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 765.81 805.4848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 806.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 762 806.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbfa95e4-e90b-4088-ba7a-b2b9da20bc05")
+		)
+		(pin "2"
+			(uuid "2972b791-5c31-47d8-bad6-cb683aabd595")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 849.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ee25024-b1df-4ff4-bd52-7557603dde6c")
+		(property "Reference" "#PWR0295"
+			(at 702.31 849.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.25v"
+			(at 694.69 849.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 849.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 849.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 849.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "750c329e-3218-46fa-8b46-0ebdec715c37")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0295")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:GND")
 		(at 280.67 824.23 0)
 		(unit 1)
@@ -87095,6 +88678,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 758.19 826.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "867f65e4-6a4e-4bf0-83a6-7186a4ebc921")
+		(property "Reference" "#PWR0304"
+			(at 758.19 833.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 758.19 831.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 758.19 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 758.19 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 758.19 826.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ac9a3a9-f10c-41dc-94c4-9ff072b36f87")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 1183.64 835.66 270)
 		(unit 1)
@@ -87921,6 +89582,165 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "C73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 769.62 821.69 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ae51061-0827-4fd3-bfce-364ac2e9a795")
+		(property "Reference" "C122"
+			(at 771.906 822.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 768.3501 825.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 773.43 820.7248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 769.62 821.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 769.62 821.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a93a9e0-b72e-417c-a471-abeb7f5abd66")
+		)
+		(pin "2"
+			(uuid "1f28a840-b931-436f-9a03-5ff7cd09405b")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 711.2 908.05 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ae9f6e9-1e1a-4e04-b141-315212c3d11a")
+		(property "Reference" "#PWR0299"
+			(at 711.2 904.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.25v"
+			(at 711.2 913.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "RIT Meera New")
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 711.2 908.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 711.2 908.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 711.2 908.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c4b27d6-b054-43c4-832a-e18812a572c7")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0299")
 					(unit 1)
 				)
 			)
@@ -94362,6 +96182,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 857.25 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d0d663c-ddb0-4828-84ec-ca1038863e0a")
+		(property "Reference" "#PWR0290"
+			(at 702.31 857.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 693.42 857.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 857.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 857.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 857.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb2ebfa0-c6b1-4b27-80b0-771e88c244e1")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0290")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 1068.07 1017.27 90)
 		(unit 1)
@@ -95462,6 +97359,87 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 767.08 866.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a51a29f9-f080-4330-b2cb-a08dae06eaf3")
+		(property "Reference" "C126"
+			(at 769.366 867.156 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 765.8101 869.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 770.89 865.1748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 767.08 866.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 767.08 866.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15ee6b48-8832-4ddb-8892-22b2535d5237")
+		)
+		(pin "2"
+			(uuid "105bef77-2e83-4667-817d-e928e4f10776")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C126")
 					(unit 1)
 				)
 			)
@@ -98205,6 +100183,85 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 862.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac3e5cc5-ae47-4869-9abd-0d3758b4afa7")
+		(property "Reference" "#PWR0297"
+			(at 702.31 862.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.25v"
+			(at 694.69 862.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 862.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 862.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 862.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a67501f4-95d0-4bbb-a6a9-ca060e3b6bea")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0297")
 					(unit 1)
 				)
 			)
@@ -103907,6 +105964,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 867.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1a2ca68-41e6-4a23-8104-0a8075372c70")
+		(property "Reference" "#PWR0291"
+			(at 702.31 867.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 693.42 867.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 867.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 867.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 867.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aab5111a-fd34-4c7c-a382-4aab226a1687")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0291")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+BATT")
 		(at 656.59 1103.63 90)
 		(unit 1)
@@ -105092,6 +107226,85 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 754.38 847.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c64bfe31-5413-4173-98bf-a568d81c7a11")
+		(property "Reference" "#PWR0300"
+			(at 760.73 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 758.19 847.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 754.38 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 754.38 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 754.38 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4d38df3-87b6-490c-b6f8-0dfe86e8b435")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0300")
 					(unit 1)
 				)
 			)
@@ -108284,6 +110497,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 844.55 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0b84290-4c0d-4c88-8f61-6ab0d0b2794d")
+		(property "Reference" "#PWR0287"
+			(at 702.31 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 693.42 844.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6535cff1-8f94-49a1-bd36-6ee2479bd2df")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0287")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDS")
 		(at 1090.93 845.82 0)
 		(unit 1)
@@ -108762,6 +111052,84 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 763.27 866.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d32330ec-ad16-4f5c-bc5a-c9ff0aa38c34")
+		(property "Reference" "#PWR0306"
+			(at 763.27 872.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 763.27 871.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 763.27 866.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 763.27 866.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 763.27 866.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab825af6-b911-4865-8454-d6821fee1c1a")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0306")
 					(unit 1)
 				)
 			)
@@ -111574,6 +113942,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 854.71 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da8b47a0-2410-41d0-a866-ebebc6a120dd")
+		(property "Reference" "#PWR0298"
+			(at 702.31 854.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.25v"
+			(at 694.69 854.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 854.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 854.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 854.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c3fd029-0c74-4bba-97b1-9e392709759e")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0298")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 1046.48 690.88 90)
 		(unit 1)
@@ -111894,6 +114341,84 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 711.2 816.61 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd1435b6-94b1-4c2a-ab3a-ed0da5a6533f")
+		(property "Reference" "#PWR0302"
+			(at 711.2 810.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 711.2 811.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 711.2 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 711.2 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 711.2 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "469ab894-2b25-4678-9274-96fd91a75cf5")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0302")
 					(unit 1)
 				)
 			)
@@ -112424,6 +114949,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 734.06 816.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e134035c-eefc-43a8-bc88-940df791def9")
+		(property "Reference" "#PWR0286"
+			(at 734.06 820.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.25v"
+			(at 734.06 811.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 734.06 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 734.06 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 734.06 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1070580-600a-4d28-ae1d-f8521e526a93")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0286")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:FERRITE_0805MP")
 		(at 237.49 829.31 0)
 		(unit 1)
@@ -112738,6 +115340,160 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 741.68 816.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3843784-f223-44de-96c3-a03b7b443656")
+		(property "Reference" "#PWR0247"
+			(at 741.68 820.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 741.68 811.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 741.68 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 741.68 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 741.68 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "562f1b3f-5f03-4412-915f-246d9b486e8a")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0247")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 765.81 806.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e426fb15-2d8e-446d-9b42-ab0fd55deb1d")
+		(property "Reference" "#PWR0303"
+			(at 765.81 810.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 765.81 801.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 765.81 806.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 765.81 806.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 765.81 806.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eaa4b22b-34d4-43e2-a57c-8a45e345bb62")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0303")
 					(unit 1)
 				)
 			)
@@ -113300,6 +116056,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 754.38 844.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e6de8e9b-611d-4af5-a47e-9764ba175260")
+		(property "Reference" "#PWR0294"
+			(at 750.57 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.25v"
+			(at 758.19 844.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 754.38 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 754.38 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 754.38 844.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6ac9f4f-7619-4ffd-88ff-26bcbe4f3125")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0294")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:GND")
 		(at 321.31 958.85 0)
 		(unit 1)
@@ -113372,6 +116207,83 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#U$043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 698.5 847.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7138261-d39a-45cd-9052-35f125db19b7")
+		(property "Reference" "#PWR0288"
+			(at 702.31 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 693.42 847.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 698.5 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 698.5 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 698.5 847.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fccc3c58-7aff-44c8-b487-e8dc27705161")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0288")
 					(unit 1)
 				)
 			)
@@ -115630,6 +118542,83 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR090")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 731.52 816.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee740867-0c1b-4e50-b00b-75b88be1ccbc")
+		(property "Reference" "#PWR0285"
+			(at 731.52 820.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 731.52 811.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 731.52 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 731.52 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 731.52 816.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f11616d1-72b3-4c86-98be-ebdf1422bc7e")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0285")
 					(unit 1)
 				)
 			)
@@ -121736,6 +124725,87 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "C96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 769.62 806.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe9ccb9c-a1f2-4a07-b830-d7c556f318a7")
+		(property "Reference" "C119"
+			(at 771.906 807.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 768.3501 810.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 773.43 805.4848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 769.62 806.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 769.62 806.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9333d66-bb47-4e30-93b9-83b9ce157787")
+		)
+		(pin "2"
+			(uuid "ae424f34-b04a-43ee-a83d-e25e0e987c17")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "C119")
 					(unit 1)
 				)
 			)
