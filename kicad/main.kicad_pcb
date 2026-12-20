@@ -2620,7 +2620,7 @@
 		(at 142.1375 106.75)
 		(descr "Resistor SMD 1225 (3264 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.koaspeer.com/pdfs/WK73S.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "REF**"
+		(property "Reference" "R50"
 			(at 0 -4.18 0)
 			(layer "F.SilkS")
 			(uuid "179d1a0b-9998-4cf1-a9cd-75afe9114aa8")
@@ -3682,8 +3682,8 @@
 		(at 188.5 89.7)
 		(descr "SMD capacitor, aluminum electrolytic, Panasonic A5 / Nichicon, 4.0x5.4mm")
 		(tags "capacitor electrolytic")
-		(property "Reference" "C"
-			(at 0 -3.2 0)
+		(property "Reference" "C50"
+			(at -1.3 2.3 0)
 			(layer "F.SilkS")
 			(uuid "4719d61b-dbda-4606-a09d-b949f952063f")
 			(effects
@@ -4117,7 +4117,7 @@
 		(at 142.8 98.65)
 		(descr "Resistor SMD 1225 (3264 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.koaspeer.com/pdfs/WK73S.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "REF**"
+		(property "Reference" "R49"
 			(at 0 -4.18 0)
 			(layer "F.SilkS")
 			(uuid "003b7088-5eb1-4ec4-af74-a3e358a40355")
@@ -10593,7 +10593,7 @@
 		(at 134.7125 98.85)
 		(descr "Resistor SMD 1225 (3264 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: https://www.koaspeer.com/pdfs/WK73S.pdf)")
 		(tags "resistor handsolder")
-		(property "Reference" "REF**"
+		(property "Reference" "R48"
 			(at 0 -4.18 0)
 			(layer "F.SilkS")
 			(uuid "9422cc7e-0029-4f15-999d-41e3b50e6821")
@@ -30945,7 +30945,7 @@
 		(at 137.6 104.7375 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C98"
 			(at -3.85 0 90)
 			(layer "B.SilkS")
 			(uuid "a326315e-1158-437d-a098-9dccae9eb922")
@@ -31097,7 +31097,7 @@
 		(at 162.2375 117.15 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C113"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "1944f04d-a68a-4a5f-9c3b-cbbde16537e3")
@@ -31401,8 +31401,8 @@
 		(at 142.1 108.9875 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
-			(at -3.55 0 90)
+		(property "Reference" "C101"
+			(at 2.1375 0 180)
 			(layer "B.SilkS")
 			(uuid "331bfe4d-2f35-4fd7-a203-86e686b0b088")
 			(effects
@@ -31705,7 +31705,7 @@
 		(at 142.95 91.75 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C73"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "aed80337-a1a4-427c-9a4b-efc8ad5c7596")
@@ -31857,7 +31857,7 @@
 		(at 142.9125 114.25)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C107"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "8f65a683-eeb2-4d62-957b-97bb361bd160")
@@ -32161,7 +32161,7 @@
 		(at 137 79.65)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C78"
 			(at -4.1 0 0)
 			(layer "B.SilkS")
 			(uuid "7b8c9f85-13b9-4cb9-9420-709208c33f33")
@@ -32465,7 +32465,7 @@
 		(at 137 82.65)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C80"
 			(at -4.05 0 0)
 			(layer "B.SilkS")
 			(uuid "2044a0ab-c4b3-421d-8ffe-715856f44d5d")
@@ -32617,7 +32617,7 @@
 		(at 138.45 91.75 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C67"
 			(at -3.9 0.05 90)
 			(layer "B.SilkS")
 			(uuid "d861a8a4-569e-4cbc-87c0-d7aa2d9c1f89")
@@ -32769,7 +32769,7 @@
 		(at 167 107.65 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C93"
 			(at -3.65 0 90)
 			(layer "B.SilkS")
 			(uuid "4b44015f-6814-47b5-b609-77315b85becc")
@@ -33073,7 +33073,7 @@
 		(at 137.6 108.9875 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C104"
 			(at -3.6 0 90)
 			(layer "B.SilkS")
 			(uuid "2fc33e03-781a-4ca7-b1b9-2b9e5210f370")
@@ -33225,7 +33225,7 @@
 		(at 171.5 103.4 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C84"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "20910aa3-b119-4057-b182-a2795ee0813c")
@@ -33529,7 +33529,7 @@
 		(at 143.6 104.7375 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C94"
 			(at -3.9 0.05 90)
 			(layer "B.SilkS")
 			(uuid "16c00f8c-d74b-458c-9463-797d4a7734b7")
@@ -33681,7 +33681,7 @@
 		(at 139.95 91.75 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C75"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "a7782380-0f31-4212-b249-002616bde416")
@@ -33985,7 +33985,7 @@
 		(at 162.2375 115.65 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C112"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "d04942b0-98bd-43bc-abaf-0266ad1c5401")
@@ -34289,7 +34289,7 @@
 		(at 142.9125 115.75)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C108"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "46695ddf-17d1-41e9-890a-5eddfb33e5d8")
@@ -34745,7 +34745,7 @@
 		(at 144.45 91.75 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C72"
 			(at -3.85 0 90)
 			(layer "B.SilkS")
 			(uuid "a3897bd8-0751-4775-9496-e3e34985d425")
@@ -35201,7 +35201,7 @@
 		(at 174.5 103.4 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C82"
 			(at -3.9 0.05 90)
 			(layer "B.SilkS")
 			(uuid "63d7ba1a-ace1-4225-88f9-8d6433762300")
@@ -36113,7 +36113,7 @@
 		(at 136.1 104.75 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C99"
 			(at -3.8625 0 90)
 			(layer "B.SilkS")
 			(uuid "d09bef4f-2f91-4ed5-86ac-48f8a65177e9")
@@ -36265,7 +36265,7 @@
 		(at 139.1 108.975 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C103"
 			(at -3.5625 0 90)
 			(layer "B.SilkS")
 			(uuid "f7fef955-c8a0-41a2-9f38-ed813f4840c1")
@@ -36417,7 +36417,7 @@
 		(at 171.5 107.65 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C90"
 			(at -3.55 0 90)
 			(layer "B.SilkS")
 			(uuid "c716b5cd-1f11-49f7-859b-69d933316ecd")
@@ -37345,7 +37345,7 @@
 		(at 168.5 103.4 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C86"
 			(at -3.85 0 90)
 			(layer "B.SilkS")
 			(uuid "542a4fe4-1c93-4ac2-9c6b-4d86b630f564")
@@ -37801,7 +37801,7 @@
 		(at 170 107.6375 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C91"
 			(at -3.5625 0 90)
 			(layer "B.SilkS")
 			(uuid "ddbc2e46-00ac-40ec-91c8-710a9fe9ae38")
@@ -37953,7 +37953,7 @@
 		(at 162.2375 112.65 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C110"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "84407229-b082-4331-9af4-badf321c1d45")
@@ -39169,7 +39169,7 @@
 		(at 170 103.4 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C85"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "a765e4e8-a8ae-4ea3-b22a-7210f337eda7")
@@ -39321,7 +39321,7 @@
 		(at 142.9125 117.25)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C109"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "bc5739d3-6877-4cf0-a9e1-fc409f303855")
@@ -40081,7 +40081,7 @@
 		(at 139.1 104.7375 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C97"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "bbae1dd6-864f-4ed2-9c1f-00a3aed142d2")
@@ -40233,7 +40233,7 @@
 		(at 167 103.4125 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C87"
 			(at -3.8625 0 90)
 			(layer "B.SilkS")
 			(uuid "d8b06903-1bac-487c-9ed3-b4633effbb4e")
@@ -40385,7 +40385,7 @@
 		(at 168.5 107.65 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C92"
 			(at -3.6 0 90)
 			(layer "B.SilkS")
 			(uuid "a4e530a9-b1ee-4fe8-9e2d-8e72c51ddad8")
@@ -40689,7 +40689,7 @@
 		(at 142.1 104.7375 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C95"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "43ebb091-f4d9-48dc-972e-16ae4f9470e5")
@@ -41449,7 +41449,7 @@
 		(at 137 78.15)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C77"
 			(at -4.05 0 0)
 			(layer "B.SilkS")
 			(uuid "1246e893-8a67-481b-8fad-35e40a29cdff")
@@ -41753,7 +41753,7 @@
 		(at 140.6 104.7375 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C96"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "88e73e26-16d8-4868-b295-baa865522433")
@@ -41905,8 +41905,8 @@
 		(at 137 84.15)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
-			(at -3.75 0.05 0)
+		(property "Reference" "C81"
+			(at -4.05 0 0)
 			(layer "B.SilkS")
 			(uuid "49712c34-ac54-47b8-83ce-6597f0b68ded")
 			(effects
@@ -42513,7 +42513,7 @@
 		(at 174.5 107.65 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C88"
 			(at -3.6 0.05 90)
 			(layer "B.SilkS")
 			(uuid "993adf7e-f51e-4e1e-9edc-83419028cddf")
@@ -42817,7 +42817,7 @@
 		(at 140.6 108.9875 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C102"
 			(at -3.55 0 90)
 			(layer "B.SilkS")
 			(uuid "e4790f9d-6843-454a-9ae2-007326eb13b6")
@@ -42969,7 +42969,7 @@
 		(at 162.2375 114.15 180)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C111"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "7b871e91-7c67-4622-8cfe-b267470661cf")
@@ -43121,7 +43121,7 @@
 		(at 173 103.4 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C83"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "1296d77b-f46a-46b2-9c41-583ad71bd7fd")
@@ -43577,7 +43577,7 @@
 		(at 136.1 108.9875 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C105"
 			(at -3.65 0 90)
 			(layer "B.SilkS")
 			(uuid "25cafac6-f85d-48e9-aaf5-13ca68ee37fe")
@@ -43729,7 +43729,7 @@
 		(at 173 107.65 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C89"
 			(at -3.55 0 90)
 			(layer "B.SilkS")
 			(uuid "0deee061-7267-4905-89f5-8aa5c8b05bd0")
@@ -44185,8 +44185,8 @@
 		(at 143.6 108.9875 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
-			(at -3.6 0.05 90)
+		(property "Reference" "C100"
+			(at -0.5125 1.3 90)
 			(layer "B.SilkS")
 			(uuid "eb4c17de-9f99-4320-b73f-1c257728069c")
 			(effects
@@ -44337,8 +44337,8 @@
 		(at 137 81.15)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
-			(at -4.05 -0.025 0)
+		(property "Reference" "C79"
+			(at -4.05 0 0)
 			(layer "B.SilkS")
 			(uuid "5fd21fa3-1a1c-4f9d-9f47-5deab11a7e01")
 			(effects
@@ -44489,7 +44489,7 @@
 		(at 142.9125 112.75)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C106"
 			(at -3.6 0 0)
 			(layer "B.SilkS")
 			(uuid "4a2f70dc-70a1-4d33-8082-584f898e1a23")
@@ -44641,7 +44641,7 @@
 		(at 141.45 91.75 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
-		(property "Reference" "C"
+		(property "Reference" "C74"
 			(at -3.9 0 90)
 			(layer "B.SilkS")
 			(uuid "8cdc98f2-e519-498d-80f0-d39bb48f3a63")
@@ -57179,28 +57179,36 @@
 		(uuid "c071bfbd-a571-4b96-bf93-bb6f0d03d0de")
 	)
 	(segment
+		(start 149.4 90.25)
+		(end 149.25 90.4)
+		(width 0.3)
+		(layer "In6.Cu")
+		(net "VCC_DRAM")
+		(uuid "26511538-e241-49dc-9ba6-bd09b2b54430")
+	)
+	(segment
+		(start 151.25 90.25)
+		(end 149.4 90.25)
+		(width 0.3)
+		(layer "In6.Cu")
+		(net "VCC_DRAM")
+		(uuid "42a0796b-3e5b-445d-90f6-6ed8f7f57226")
+	)
+	(segment
+		(start 149.25 90.4)
+		(end 148.7 90.4)
+		(width 0.3)
+		(layer "In6.Cu")
+		(net "VCC_DRAM")
+		(uuid "504d4561-0a9f-4a8c-85a1-970fb088d6f1")
+	)
+	(segment
 		(start 151.75 89.75)
 		(end 151.25 90.25)
 		(width 0.3)
 		(layer "In6.Cu")
 		(net "VCC_DRAM")
-		(uuid "93b94ca6-0102-45db-bc41-abc782013d99")
-	)
-	(segment
-		(start 148.85 90.25)
-		(end 148.7 90.4)
-		(width 0.3)
-		(layer "In6.Cu")
-		(net "VCC_DRAM")
-		(uuid "ca4d5514-4813-4594-8743-7370fed9f2ef")
-	)
-	(segment
-		(start 151.25 90.25)
-		(end 148.85 90.25)
-		(width 0.3)
-		(layer "In6.Cu")
-		(net "VCC_DRAM")
-		(uuid "d1d44ff9-dd3d-4330-80bb-6c1706058470")
+		(uuid "ef7f9955-190a-4c79-b9bf-7e2f3aac5815")
 	)
 	(segment
 		(start 200.93 70.5325)
@@ -59399,6 +59407,102 @@
 		(layer "F.Cu")
 		(net "TEMP")
 		(uuid "d2e6ee1f-7c6f-4255-a019-0113a35f6ea8")
+	)
+	(segment
+		(start 137.9 98.2)
+		(end 137.25 98.85)
+		(width 0.1)
+		(layer "F.Cu")
+		(net "SZQ")
+		(uuid "3b070b98-285a-4be7-9c12-2289c44d0017")
+	)
+	(segment
+		(start 155.65 89.75)
+		(end 155.9 90)
+		(width 0.1)
+		(layer "F.Cu")
+		(net "SZQ")
+		(uuid "8eba2d98-656b-44c2-95c1-d979c24153ae")
+	)
+	(segment
+		(start 137.25 98.85)
+		(end 136.125 98.85)
+		(width 0.1)
+		(layer "F.Cu")
+		(net "SZQ")
+		(uuid "af4a06ec-2c9b-41aa-8d1f-bb15fd19cee0")
+	)
+	(segment
+		(start 155.9 90)
+		(end 156.25 90)
+		(width 0.1)
+		(layer "F.Cu")
+		(net "SZQ")
+		(uuid "bd01cdba-85c2-4ca4-b931-546aa7bef85c")
+	)
+	(via
+		(at 137.9 98.2)
+		(size 0.5)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(net "SZQ")
+		(uuid "34fd2273-9ba4-499e-96fd-d16ace9999f3")
+	)
+	(via
+		(at 156.25 90)
+		(size 0.3)
+		(drill 0.1)
+		(layers "F.Cu" "B.Cu")
+		(net "SZQ")
+		(uuid "f46a4e2d-1ab4-441e-bc3c-49a19593406e")
+	)
+	(segment
+		(start 156.25 90)
+		(end 153.95 87.7)
+		(width 0.1)
+		(layer "In4.Cu")
+		(net "SZQ")
+		(uuid "2cda180d-9aec-4cff-ab8f-fcd5b871ffb6")
+	)
+	(segment
+		(start 146.8 87.7)
+		(end 144.8 89.7)
+		(width 0.1)
+		(layer "In4.Cu")
+		(net "SZQ")
+		(uuid "55f32b91-dcfc-41a0-967b-30597a24c7d7")
+	)
+	(segment
+		(start 153.95 87.7)
+		(end 146.8 87.7)
+		(width 0.1)
+		(layer "In4.Cu")
+		(net "SZQ")
+		(uuid "bcc06711-8505-44cc-a818-42e8ad0ebd26")
+	)
+	(segment
+		(start 137.9 91.95)
+		(end 137.9 98.2)
+		(width 0.1)
+		(layer "In4.Cu")
+		(net "SZQ")
+		(uuid "df64413b-4528-4efb-9a0b-381eac6bbf4d")
+	)
+	(segment
+		(start 144.8 89.7)
+		(end 140.15 89.7)
+		(width 0.1)
+		(layer "In4.Cu")
+		(net "SZQ")
+		(uuid "ee848450-b4b5-46bf-9399-5b55d302dd6b")
+	)
+	(segment
+		(start 140.15 89.7)
+		(end 137.9 91.95)
+		(width 0.1)
+		(layer "In4.Cu")
+		(net "SZQ")
+		(uuid "f6abe59e-1fb0-451d-a137-fb5bd25fe828")
 	)
 	(segment
 		(start 185.94125 99.425)
@@ -118870,6 +118974,30 @@
 		(net "PC16")
 		(uuid "d0e1bed1-0134-45c2-8ad2-6bcdbc704355")
 	)
+	(via
+		(at 139.4 85.8)
+		(size 0.3)
+		(drill 0.1)
+		(layers "F.Cu" "B.Cu")
+		(net "vddi")
+		(uuid "e41f046c-e12c-4a90-81b0-a0cc004e5b47")
+	)
+	(segment
+		(start 139.4 85.8)
+		(end 139.4 85.5)
+		(width 0.1)
+		(layer "B.Cu")
+		(net "vddi")
+		(uuid "229d3ee2-4df9-451a-b6d4-ac7ba7d4a183")
+	)
+	(segment
+		(start 139.4 85.5)
+		(end 139.9 85)
+		(width 0.1)
+		(layer "B.Cu")
+		(net "vddi")
+		(uuid "74828a2b-434e-4f38-bf48-485886f44561")
+	)
 	(segment
 		(start 135.45 88.3)
 		(end 135.45 88.75)
@@ -119301,126 +119429,6 @@
 		(layer "B.Cu")
 		(net "DXOUT")
 		(uuid "5eedcbca-dcb6-46bd-b0a8-e87f47753ff7")
-	)
-	(segment
-		(start 137.9 98.2)
-		(end 137.25 98.85)
-		(width 0.1)
-		(layer "F.Cu")
-		(net "SZQ")
-		(uuid "3b070b98-285a-4be7-9c12-2289c44d0017")
-	)
-	(segment
-		(start 155.65 89.75)
-		(end 155.9 90)
-		(width 0.1)
-		(layer "F.Cu")
-		(net "SZQ")
-		(uuid "8eba2d98-656b-44c2-95c1-d979c24153ae")
-	)
-	(segment
-		(start 137.25 98.85)
-		(end 136.125 98.85)
-		(width 0.1)
-		(layer "F.Cu")
-		(net "SZQ")
-		(uuid "af4a06ec-2c9b-41aa-8d1f-bb15fd19cee0")
-	)
-	(segment
-		(start 155.9 90)
-		(end 156.25 90)
-		(width 0.1)
-		(layer "F.Cu")
-		(net "SZQ")
-		(uuid "bd01cdba-85c2-4ca4-b931-546aa7bef85c")
-	)
-	(via
-		(at 137.9 98.2)
-		(size 0.5)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(net "SZQ")
-		(uuid "34fd2273-9ba4-499e-96fd-d16ace9999f3")
-	)
-	(via
-		(at 156.25 90)
-		(size 0.3)
-		(drill 0.1)
-		(layers "F.Cu" "B.Cu")
-		(net "SZQ")
-		(uuid "f46a4e2d-1ab4-441e-bc3c-49a19593406e")
-	)
-	(segment
-		(start 156.25 90)
-		(end 153.95 87.7)
-		(width 0.1)
-		(layer "In4.Cu")
-		(net "SZQ")
-		(uuid "2cda180d-9aec-4cff-ab8f-fcd5b871ffb6")
-	)
-	(segment
-		(start 146.8 87.7)
-		(end 144.8 89.7)
-		(width 0.1)
-		(layer "In4.Cu")
-		(net "SZQ")
-		(uuid "55f32b91-dcfc-41a0-967b-30597a24c7d7")
-	)
-	(segment
-		(start 153.95 87.7)
-		(end 146.8 87.7)
-		(width 0.1)
-		(layer "In4.Cu")
-		(net "SZQ")
-		(uuid "bcc06711-8505-44cc-a818-42e8ad0ebd26")
-	)
-	(segment
-		(start 137.9 91.95)
-		(end 137.9 98.2)
-		(width 0.1)
-		(layer "In4.Cu")
-		(net "SZQ")
-		(uuid "df64413b-4528-4efb-9a0b-381eac6bbf4d")
-	)
-	(segment
-		(start 144.8 89.7)
-		(end 140.15 89.7)
-		(width 0.1)
-		(layer "In4.Cu")
-		(net "SZQ")
-		(uuid "ee848450-b4b5-46bf-9399-5b55d302dd6b")
-	)
-	(segment
-		(start 140.15 89.7)
-		(end 137.9 91.95)
-		(width 0.1)
-		(layer "In4.Cu")
-		(net "SZQ")
-		(uuid "f6abe59e-1fb0-451d-a137-fb5bd25fe828")
-	)
-	(via
-		(at 139.4 85.8)
-		(size 0.3)
-		(drill 0.1)
-		(layers "F.Cu" "B.Cu")
-		(net "vddi")
-		(uuid "e41f046c-e12c-4a90-81b0-a0cc004e5b47")
-	)
-	(segment
-		(start 139.4 85.8)
-		(end 139.4 85.5)
-		(width 0.1)
-		(layer "B.Cu")
-		(net "vddi")
-		(uuid "229d3ee2-4df9-451a-b6d4-ac7ba7d4a183")
-	)
-	(segment
-		(start 139.4 85.5)
-		(end 139.9 85)
-		(width 0.1)
-		(layer "B.Cu")
-		(net "vddi")
-		(uuid "74828a2b-434e-4f38-bf48-485886f44561")
 	)
 	(zone
 		(net "GND")
