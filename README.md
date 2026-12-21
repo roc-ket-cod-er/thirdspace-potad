@@ -53,7 +53,7 @@ it runs a custom linux-based distro designed using buildroot for lightweight eff
   * `scripts/run-qemu.sh`: boot in QEMU to test stuff
  
 **keyboard**
-* keyboard code is in `kicad/keyboard/code`. Install CircuitPython onto your keyboard, and then using Thonny add the `code.py` file and the `kmk` folder.
+* keyboard code is in `keyboard_firmware`. it gets flashed onto the rp2040 over swd, check `keyboard_firmware/readme.md` for how
 
 software development led by SwedishSplidney
 
