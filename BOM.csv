@@ -5,6 +5,7 @@ REALTEK RTL8723DS-CG,1,the wifi module,$2.15,https://www.lcsc.com/product-detail
 SAMSUNG K4UBE3D4AB-MGCL,1,32Gb lpddr4x,$80.15,https://www.lcsc.com/product-detail/C5827966.html?s_z=n_q_l_sdram
 GRAPHIC DISPLAY TFT RGB,1,lcd display,$27.50,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1680/10670023
 TI TFP401PZP,1, screens diver,$9.72,https://www.lcsc.com/product-detail/C2867606.html
+rp2040,1,kb logic chip,$1.10,https://www.lcsc.com/product-detail/C2040.html
 RICHTEK RT8010GQW,1,buck converter,$1.60,https://www.lcsc.com/product-detail/C130803.html?s_z=n_q_richtek%2520rt8010
 MICROCHIP MCP1612T-ADJI/MF,1,buck converter,1.74,https://www.lcsc.com/product-detail/C623024.html
 SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR,70,,$0.61*70,https://www.digikey.com/en/products/detail/c-k/PTS125SM43/253361
@@ -59,7 +60,7 @@ KOA RN73R1JTTD7233F100,1,resistor 730k,$0.05,https://www.lcsc.com/product-detail
 APV APH252012C2R2MP01,1,inductor 2.2uh,$0.62,https://www.lcsc.com/product-detail/C42455362.html?s_z=h_q_Fixed%2520Inductors
 APV APH0420T3R3M,1,inductor 3.3uh,$0.46,https://www.lcsc.com/product-detail/C5349667.html?s_z=n_q_t_inductor
 APV ANR3015T100M,4,indutor,$0.78,https://www.lcsc.com/product-detail/C6364790.html
-3d print,1,,$?,
+3d print,1,,$15.43,
 pcb-main,1,,$141.76,https://cart.jlcpcb.com
 pcb-kb-mid,1,,$9.70,https://cart.jlcpcb.com
 pcb-kb-right,1,,$4.00,https://cart.jlcpcb.com
