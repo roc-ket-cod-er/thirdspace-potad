@@ -27,6 +27,8 @@ FAN5333bsx,1,boost converter,$0.98,https://jlcpcb.com/partdetail/onsemi-FAN5333B
 TI TPS62200DBVT,3,buck converter,$2.08,https://www.lcsc.com/product-detail/C2070783.html?s_z=n_q_TPS62200DBVT
 JST conector,1,,$0.93,https://www.lcsc.com/product-detail/_JST_B2B-EH-A-LF-SN_B2B-EH-A-LF-SN_C160262.html
 F32Q-1A7H1-11040,1,,$2,https://www.digikey.be/en/products/detail/amphenol-cs-fci/F32Q-1A7H1-11040/11564739
+kinghelm KH-FG1.0-H2.0-4PIN,2,4 pin ffc,$0.58,https://www.lcsc.com/product-detail/C2797223.html
+GUOCONN 0.5*8P*300*A*4/4*8/8,4,8pin ffc,$0.62,https://www.lcsc.com/product-detail/C54560939.html
 FH 0402CG150J500NT,2,capacitor 15pf,$0.19,https://www.lcsc.com/product-detail/C1548.html
 Samsung Electro-Mechanics CL05C330JB5NNNC,1,capacitor 30pf,$0.76,https://www.lcsc.com/product-detail/C70465.html?s_z=n_q_t_capacitor
 YAGEO CC0603KRX7R9BB104,1,capacitor 100pf,$0.52,https://www.lcsc.com/product-detail/C14663.html
@@ -49,11 +51,11 @@ YAGEO RC0603FR-07100RL,1,resistor 100,$0.21,https://www.lcsc.com/product-detail/
 VO 0805 ±5% 240Ω,3,resistors 240,$0.32,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vo-0805-5-240_C2889539.html
 YAGEO RC0805FR-071KL,5,resistors 1k,$0.28,https://www.lcsc.com/product-detail/C95781.html
 YAGEO RC0603FR-072KL,1,resistor 2k,$0.17,https://www.lcsc.com/product-detail/C105576.html
-UNI-ROYAL 0402WGF5101TCE,4,resistors 5.1k,$0.08,https://www.lcsc.com/product-detail/C25905.html
+UNI-ROYAL 0402WGF5101TCE,6,resistors 5.1k,$0.08,https://www.lcsc.com/product-detail/C25905.html
 EVER OHMS QR0805J10K0P05Z,2,resistors 10k,$0.51,https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_10KR-10K-5_C149881.html
-YAGEO RC0603FR-072KL,1,resistor 150k,$0.17,https://www.lcsc.com/product-detail/C105576.html
+FOJAN FRC0603F1503TS,1,resistor 150k,$0.17,https://www.lcsc.com/product-detail/C2906993.html
 FOJAN FRC0603F1803TS,1,resistor 180k,$0.15,https://www.lcsc.com/product-detail/C2906999.html
-VISHAY CRCW0805400KJNTA,1,resistor 400,$0.54,https://www.lcsc.com/product-detail/C4288296.html
+VISHAY CRCW0805400KJNTA,1,resistor 400k,$0.54,https://www.lcsc.com/product-detail/C4288296.html
 FOJAN FRC0603F4703TS,1,resistor 470k,$0.15,https://www.lcsc.com/produchttps://www.lcsc.com/product-detail/C42455362.html?s_z=h_q_Fixed%2520Inductorst-detail/C2907040.html
 SIE CRF0805Q5003BN,1,resistor 500k,$0.4,https://www.lcsc.com/product-detail/C55205328.html
 KOA RN73R1JTTD7233F100,1,resistor 730k,$0.05,https://www.lcsc.com/product-detail/C4345725.html
