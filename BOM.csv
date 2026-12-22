@@ -27,7 +27,7 @@ FAN5333bsx,1,boost converter,$0.98,https://jlcpcb.com/partdetail/onsemi-FAN5333B
 TI TPS62200DBVT,3,buck converter,$2.08,https://www.lcsc.com/product-detail/C2070783.html?s_z=n_q_TPS62200DBVT
 JST conector,1,,$0.93,https://www.lcsc.com/product-detail/_JST_B2B-EH-A-LF-SN_B2B-EH-A-LF-SN_C160262.html
 F32Q-1A7H1-11040,1,,$2,https://www.digikey.be/en/products/detail/amphenol-cs-fci/F32Q-1A7H1-11040/11564739
-kinghelm KH-FG1.0-H2.0-4PIN,2,4 pin ffc,$0.58,https://www.lcsc.com/product-detail/C2797223.html
+MOLEX 5051100492,2,4 pin ffc,$0.63,https://www.lcsc.com/product-detail/C588007.html
 GUOCONN 0.5*8P*300*A*4/4*8/8,4,8pin ffc,$0.62,https://www.lcsc.com/product-detail/C54560939.html
 FH 0402CG150J500NT,2,capacitor 15pf,$0.19,https://www.lcsc.com/product-detail/C1548.html
 Samsung Electro-Mechanics CL05C330JB5NNNC,1,capacitor 30pf,$0.76,https://www.lcsc.com/product-detail/C70465.html?s_z=n_q_t_capacitor
@@ -46,7 +46,7 @@ Samsung Electro-Mechanics CL21A106KAYNNNE,2,capacitor 10uf ceramic,$0.45,https:/
 FOJAN FRL1206JR400TS,1,resistor 0.4,$0.5,https://www.lcsc.com/product-detail/C2934306.html
 FOJAN FRC1210J5R1 TS,1,resistor 5.1,$0.71,https://www.lcsc.com/product-detail/C2933870.html
 YAGEO RC0603FR-0710RL,1,resistor 10,$0.61,https://www.lcsc.com/product-detail/C109318.html
-YAGEO RC0402FR-0733RL,1,resistor 12,$0.26,https://www.lcsc.com/product-detail/C138002.html
+FOJAN FRC0402F12R0TS,1,resistor 12,$0.26,https://www.lcsc.com/product-detail/C2909317.html
 VISHAY PAT0805E25R0BST1,1,reistor 25,$1.72,https://www.lcsc.com/product-detail/C4246601.html
 VISHAY CRCW010033R0FREL,24,resistor 33,$0.58,https://www.lcsc.com/product-detail/C2081969.html
 YAGEO RC0603FR-07100RL,1,resistor 100,$0.21,https://www.lcsc.com/product-detail/C105588.html
@@ -58,12 +58,14 @@ EVER OHMS QR0805J10K0P05Z,2,resistors 10k,$0.51,https://www.lcsc.com/product-det
 FOJAN FRC0603F1503TS,1,resistor 150k,$0.17,https://www.lcsc.com/product-detail/C2906993.html
 FOJAN FRC0603F1803TS,1,resistor 180k,$0.15,https://www.lcsc.com/product-detail/C2906999.html
 VISHAY CRCW0805400KJNTA,1,resistor 400k,$0.54,https://www.lcsc.com/product-detail/C4288296.html
-FOJAN FRC0603F4703TS,1,resistor 470k,$0.15,https://www.lcsc.com/produchttps://www.lcsc.com/product-detail/C42455362.html?s_z=h_q_Fixed%2520Inductorst-detail/C2907040.html
+FOJAN FRC0603F4703TS,1,resistor 470k,$0.15,https://www.lcsc.com/product-detail/C2907040.html?s_z=n_q_FOJAN%2520FRC0603F4703TS
 SIE CRF0805Q5003BN,1,resistor 500k,$0.4,https://www.lcsc.com/product-detail/C55205328.html
 KOA RN73R1JTTD7233F100,1,resistor 730k,$0.05,https://www.lcsc.com/product-detail/C4345725.html
 APV APH252012C2R2MP01,1,inductor 2.2uh,$0.62,https://www.lcsc.com/product-detail/C42455362.html?s_z=h_q_Fixed%2520Inductors
 APV APH0420T3R3M,1,inductor 3.3uh,$0.46,https://www.lcsc.com/product-detail/C5349667.html?s_z=n_q_t_inductor
 APV ANR3015T100M,4,indutor,$0.78,https://www.lcsc.com/product-detail/C6364790.html
+GUOCONN 0.5*8P*300*A*4/4*8/8,2,ffc cable 8pins,$0.62,https://www.lcsc.com/product-detail/C54560939.html
+JUSHUO JS05A-04P-020-3-4,1,ffc CABLE 4pins,$0.35,https://www.lcsc.com/product-detail/C22434835.html
 3d print,1,,$15.43,
 pcb-main,1,,$141.76,https://cart.jlcpcb.com
 pcb-kb-mid,1,,$9.70,https://cart.jlcpcb.com
