@@ -1,0 +1,51 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "17862694/2/2.50/6/3/1"
+.Creator "SamacSys ECAD Model FS8205A"
+.Number "FS8205A"
+	..Name "FS8205A"
+		...Default
+	..Label "FS8205A"
+		...Default
+	..Desc "Dual N-Channel Enhancement Power Mosfet"
+	..RefPrefix "Q"
+	..TopCell "SOT95P280X125-6N"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"TECH PUBLIC",	"Text"
+	..Prop "Manufacturer_Part_Number",	"FS8205A",	"Text"
+	..Prop "Mouser Part Number",	"",	"Text"
+	..Prop "Mouser Price/Stock",	"",	"Text"
+	..Prop "Arrow Part Number",	"",	"Text"
+	..Prop "Arrow Price/Stock",	"",	"Text"
+	..Prop "Description",	"Dual N-Channel Enhancement Power Mosfet",	"Text"
+	..Prop "Datasheet Link",	"http://www.techpublic.com.tw/pdf/FS8205A.pdf",	"Text"
+	..Prop "Height",	"1.25",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+		...SwapID	"P4"
+		...SwapID	"P5"
+	..Symbol	"SamacSys:FS8205A"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"S1"
+			....PinName	"D1/D2_1"
+			....PinName	"S2"
+			....PinName	"G2"
+			....PinName	"D1/D2_2"
+			....PinName	"G1"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
+			....PinNumber	"5"
+			....PinNumber	"6"

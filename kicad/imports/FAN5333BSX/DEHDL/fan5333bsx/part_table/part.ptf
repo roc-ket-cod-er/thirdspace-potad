@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'FAN5333BSX'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "onsemi", "FAN5333BSX" (!) = "", "SOT95P280X145-5N", "SOT23 (5-Pin)", "512-FAN5333BSX", "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FAN5333BSX?qs=7b5JlGc8jUgG8nkhKPwSvQ%3D%3D", "FAN5333BSX", "null?utm_currency=USD&region=asia", "Low Feedback Voltage; Internal Compensation; Low Shutdown Current: <1A; Thermal Shutdown; Up to 1.5A Peak Switch Current; Low Noise; Adjustable Output Voltage; 1.5MHz Switching Frequency; 5-Lead SOT-23 Package; Fixed-Frequency PWM Operation; Over-Voltage Protection; 315mV Feedback Voltage; Cycle-by-Cycle Current Limit; 1.5W Output Power Capability", "https://www.onsemi.com/pub/Collateral/FAN5333B-D.pdf", "1.45 mm"
+END_PART
+
+END.

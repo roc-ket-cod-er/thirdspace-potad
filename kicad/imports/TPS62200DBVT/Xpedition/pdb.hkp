@@ -1,0 +1,48 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "526133/2/2.50/5/3/1"
+.Creator "SamacSys ECAD Model TPS62200DBVT"
+.Number "TPS62200DBVT"
+	..Name "TPS62200DBVT"
+		...Default
+	..Label "TPS62200DBVT"
+		...Default
+	..Desc "Texas Instruments TPS62200DBVT, Boost Converter Controller 300mA Adjustable, 0.7  6 V, 1000 kHz, 5-Pin SOT-23"
+	..RefPrefix "IC"
+	..TopCell "SOT95P280X145-5N"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Texas Instruments",	"Text"
+	..Prop "Manufacturer_Part_Number",	"TPS62200DBVT",	"Text"
+	..Prop "Mouser Part Number",	"595-TPS62200DBVT",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS62200DBVT?qs=Gse6rAGbi7%252Bu2YYDS1VgPQ%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"TPS62200DBVT",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/tps62200dbvt/texas-instruments",	"Text"
+	..Prop "Description",	"Texas Instruments TPS62200DBVT, Boost Converter Controller 300mA Adjustable, 0.7  6 V, 1000 kHz, 5-Pin SOT-23",	"Text"
+	..Prop "Datasheet Link",	"http://www.ti.com/lit/gpn/tps62200",	"Text"
+	..Prop "Height",	"1.45",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+		...SwapID	"P4"
+	..Symbol	"SamacSys:TPS62200DBVT"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"VI"
+			....PinName	"GND"
+			....PinName	"EN"
+			....PinName	"FB"
+			....PinName	"SW"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
+			....PinNumber	"5"

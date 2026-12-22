@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP FS8205A
+D Dual N-Channel Enhancement Power Mosfet
+K
+F http://www.techpublic.com.tw/pdf/FS8205A.pdf
+$ENDCMP
+#
+#End Doc Library

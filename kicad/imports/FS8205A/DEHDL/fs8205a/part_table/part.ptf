@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'FS8205A'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "TECH PUBLIC", "FS8205A" (!) = "", "SOT95P280X125-6N", "SOT23 (6-Pin)", "", "", "", "", "Dual N-Channel Enhancement Power Mosfet", "http://www.techpublic.com.tw/pdf/FS8205A.pdf", "1.25 mm"
+END_PART
+
+END.

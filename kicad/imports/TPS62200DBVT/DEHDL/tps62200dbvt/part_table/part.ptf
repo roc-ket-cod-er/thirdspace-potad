@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'TPS62200DBVT'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "TPS62200DBVT" (!) = "", "SOT95P280X145-5N", "SOT23 (5-Pin)", "595-TPS62200DBVT", "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS62200DBVT?qs=Gse6rAGbi7%252Bu2YYDS1VgPQ%3D%3D", "TPS62200DBVT", "https://www.arrow.com/en/products/tps62200dbvt/texas-instruments", "Texas Instruments TPS62200DBVT, Boost Converter Controller 300mA Adjustable, 0.7  6 V, 1000 kHz, 5-Pin SOT-23", "http://www.ti.com/lit/gpn/tps62200", "1.45 mm"
+END_PART
+
+END.

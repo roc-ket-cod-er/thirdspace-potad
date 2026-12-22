@@ -1,10 +1,67 @@
 Name,count,notes,price,link
 allwinner h616,1,primary cpu/gpu,$9.41,https://www.lcsc.com/product-detail/C5365289.html?s_z=n_q_allwinner%2520h616
 SAMSUNG KLMBG2JETD-B041,1,emmc flash,$45.24,https://www.lcsc.com/product-detail/C2803245.html?s_z=n_q_samsung%2520klmbg2jetd-b041
-REALTEK RTL8211F-CG,1,the wifi module,$1.22,https://www.lcsc.com/product-detail/C187932.html?s_z=n_q_RTL8211F-CG
+REALTEK RTL8723DS-CG,1,the wifi module,$2.15,https://www.lcsc.com/product-detail/C2762334.html
 SAMSUNG K4UBE3D4AB-MGCL,1,32Gb lpddr4x,$80.15,https://www.lcsc.com/product-detail/C5827966.html?s_z=n_q_l_sdram
 GRAPHIC DISPLAY TFT RGB,1,lcd display,$27.50,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1680/10670023
 TI TFP401PZP,1, screens diver,$9.72,https://www.lcsc.com/product-detail/C2867606.html
+rp2040,1,kb logic chip,$1.10,https://www.lcsc.com/product-detail/C2040.html
+RICHTEK RT8010GQW,1,buck converter,$1.60,https://www.lcsc.com/product-detail/C130803.html?s_z=n_q_richtek%2520rt8010
+MICROCHIP MCP1612T-ADJI/MF,1,buck converter,1.74,https://www.lcsc.com/product-detail/C623024.html
 SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR,70,,$0.61*70,https://www.digikey.com/en/products/detail/c-k/PTS125SM43/253361
 usbc,2,,$0.64*2,https://www.lcsc.com/product-detail/C2927038.html
 usba,2,,$0.19*2,https://www.lcsc.com/product-detail/C720525.html
+diode,70,,$0.59,https://www.lcsc.com/product-detail/C258182.html
+Shikues MBR0540,1, diode,$1,https://www.lcsc.com/product-detail/C116159.html
+MSKSEMI 1SMA5931BT3G-MS,1,diode,$0.64,https://www.lcsc.com/product-detail/C18547733.html?is_substitute=1&original_product_code=C5919950&original_unit_price=0.2051
+NATIONSTAR NCD0805G1,1,green,$0.69,https://www.lcsc.com/product-detail/C84260.html
+NATIONSTAR NCD1206R1,1,red,$50,https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Red-LED-SMDLED-88-115mcd_C84270.html
+crystal,1,24mhz,$0.47,https://www.lcsc.com/product-detail/crystals_yxc-crystal-oscillators-xl7el89cmi-111ylc-24m_C2965581.html
+crystal,1,12mhz,$0.53,https://www.lcsc.com/product-detail/C14871.html
+W25Q128JVS,1,data storage stuff yk,$2.71,https://www.lcsc.com/product-detail/C113767.html
+battery,1,3000mAh,$19,https://www.amazon.com/MakerFocus-Rechargeable-Protection-Insulated-Development/dp/B0DK5BBKM5?dib=eyJ2IjoiMSJ9.fcOxmdtJ93uZEyVtvJOA-CgRjmPRqd2yIn4W-pMN1fojMDhrylzWzbmPqcT7oRkSTsYJ19o1lETJy61QUbisj5Ij6qThmhYzx1-O614n9_wD0z7YD7sepYslcPzlEj71lfCDxE73sHkb6TOvSrJcTGlItkObE2gO_Hdp8ozCk3J87h-6IT_URIFGWHdnTCz170Da7CiEZ6QLCMxO9E9PNdNYr9SJY8llVHhO8h2jaqD6xaMD3xfhogaimhaeTo2_lFtqfJBC5IhVyE_p_11fNZ_UZE48mtmEC-VXrA2q8jM._5dbjHY_0-4KJ7zbcJGeTXUKxF5cjcN8F_6amENi5vE&dib_tag=se&keywords=1s%2Blipo%2Bbattery&qid=1796406447&sr=8-29&th=1
+TP4056,1,power stuff,$0.61,https://www.lcsc.com/product-detail/Battery-Management-ICs_TPOWER-TP4056_C382139.html
+DW01,1,battery protector,$0.63,https://www.lcsc.com/product-detail/C181096.html?s_z=n_q_x_dw01
+Fortune Semicon FS8205,1,mosfets,$0.2,https://www.lcsc.com/product-detail/MOSFET_Fortune-Semicon-FS8205_C32254.html
+FAN5333bsx,1,boost converter,$0.98,https://jlcpcb.com/partdetail/onsemi-FAN5333BSX/C457660
+TI TPS62200DBVT,3,buck converter,$2.08,https://www.lcsc.com/product-detail/C2070783.html?s_z=n_q_TPS62200DBVT
+JST conector,1,,$0.93,https://www.lcsc.com/product-detail/_JST_B2B-EH-A-LF-SN_B2B-EH-A-LF-SN_C160262.html
+F32Q-1A7H1-11040,1,,$2,https://www.digikey.be/en/products/detail/amphenol-cs-fci/F32Q-1A7H1-11040/11564739
+FH 0402CG150J500NT,2,capacitor 15pf,$0.19,https://www.lcsc.com/product-detail/C1548.html
+Samsung Electro-Mechanics CL05C330JB5NNNC,1,capacitor 30pf,$0.76,https://www.lcsc.com/product-detail/C70465.html?s_z=n_q_t_capacitor
+YAGEO CC0603KRX7R9BB104,1,capacitor 100pf,$0.52,https://www.lcsc.com/product-detail/C14663.html
+YAGEO CC0603KRX7R9BB102,1,capacitor 1nf,$0.51,https://www.lcsc.com/product-detail/C100040.html?s_z=h_q_t_capacitor
+GCQ0335C1H200JB01D ,1,capacitor 20nf,$0.13,https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCQ0335C1H200JB01D?qs=sGAEpiMZZMsh%252B1woXyUXj%2Fze%252BJJ8bUKCMhOtMb%252BfYZM%3D
+FH 0603B303K500NT,1,capacitor 30nf,$0.92,https://www.lcsc.com/product-detail/C6563225.html?s_z=n_q_t_capacitor
+VISHAY S503Z69Z5UL63L0R,1,capacitor 50nf,$0.99,https://www.lcsc.com/product-detail/C1620729.html?s_z=n_q_t_capacitor
+YAGEO CC0603KRX7R9BB104,112,capacitor 0.1uf,$0.52,https://www.lcsc.com/product-detail/C14663.html
+YAGEO CC0805KKX7R8BB105,4,capacitor 1uf,$1.11,https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0805KKX7R8BB105_C91186.html
+Samsung Electro-Mechanics CL10A475KP8NNNC,3,capacitor 4.7uf,$0.18,https://www.lcsc.com/product-detail/C1705.html
+DMBJ RVT1C100M0405 10UF 16V,10,capacitor 10uf,$0.66,https://www.lcsc.com/product-detail/C1548.html
+Samsung Electro-Mechanics CL21A106KAYNNNE,2,capacitor 10uf ceramic,$0.45,https://www.lcsc.com/product-detail/C15850.html?s_z=h_q_t_capacitor
+FOJAN FRL1206JR400TS,1,resistor 0.4,$0.5,https://www.lcsc.com/product-detail/C2934306.html
+FOJAN FRC1210J5R1 TS,1,resistor 5.1,$0.71,https://www.lcsc.com/product-detail/C2933870.html
+YAGEO RC0603FR-0710RL,1,resistor 10,$0.61,https://www.lcsc.com/product-detail/C109318.html
+YAGEO RC0402FR-0733RL,1,resistor 12,$0.26,https://www.lcsc.com/product-detail/C138002.html
+VISHAY PAT0805E25R0BST1,1,reistor 25,$1.72,https://www.lcsc.com/product-detail/C4246601.html
+VISHAY CRCW010033R0FREL,24,resistor 33,$0.58,https://www.lcsc.com/product-detail/C2081969.html
+YAGEO RC0603FR-07100RL,1,resistor 100,$0.21,https://www.lcsc.com/product-detail/C105588.html
+VO 0805 ±5% 240Ω,3,resistors 240,$0.32,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vo-0805-5-240_C2889539.html
+YAGEO RC0805FR-071KL,5,resistors 1k,$0.28,https://www.lcsc.com/product-detail/C95781.html
+YAGEO RC0603FR-072KL,1,resistor 2k,$0.17,https://www.lcsc.com/product-detail/C105576.html
+UNI-ROYAL 0402WGF5101TCE,4,resistors 5.1k,$0.08,https://www.lcsc.com/product-detail/C25905.html
+EVER OHMS QR0805J10K0P05Z,2,resistors 10k,$0.51,https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_10KR-10K-5_C149881.html
+YAGEO RC0603FR-072KL,1,resistor 150k,$0.17,https://www.lcsc.com/product-detail/C105576.html
+FOJAN FRC0603F1803TS,1,resistor 180k,$0.15,https://www.lcsc.com/product-detail/C2906999.html
+VISHAY CRCW0805400KJNTA,1,resistor 400,$0.54,https://www.lcsc.com/product-detail/C4288296.html
+FOJAN FRC0603F4703TS,1,resistor 470k,$0.15,https://www.lcsc.com/produchttps://www.lcsc.com/product-detail/C42455362.html?s_z=h_q_Fixed%2520Inductorst-detail/C2907040.html
+SIE CRF0805Q5003BN,1,resistor 500k,$0.4,https://www.lcsc.com/product-detail/C55205328.html
+KOA RN73R1JTTD7233F100,1,resistor 730k,$0.05,https://www.lcsc.com/product-detail/C4345725.html
+APV APH252012C2R2MP01,1,inductor 2.2uh,$0.62,https://www.lcsc.com/product-detail/C42455362.html?s_z=h_q_Fixed%2520Inductors
+APV APH0420T3R3M,1,inductor 3.3uh,$0.46,https://www.lcsc.com/product-detail/C5349667.html?s_z=n_q_t_inductor
+APV ANR3015T100M,4,indutor,$0.78,https://www.lcsc.com/product-detail/C6364790.html
+3d print,1,,$15.43,
+pcb-main,1,,$141.76,https://cart.jlcpcb.com
+pcb-kb-mid,1,,$9.70,https://cart.jlcpcb.com
+pcb-kb-right,1,,$4.00,https://cart.jlcpcb.com
+pcb-kb-left,1,,$4.00,https://cart.jlcpcb.com

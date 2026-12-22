@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP FAN5333BSX
+D Low Feedback Voltage; Internal Compensation; Low Shutdown Current: <1A; Thermal Shutdown; Up to 1.5A Peak Switch Current; Low Noise; Adjustable Output Voltage; 1.5MHz Switching Frequency; 5-Lead SOT-23 Package; Fixed-Frequency PWM Operation; Over-Voltage Protection; 315mV Feedback Voltage; Cycle-by-Cycle Current Limit; 1.5W Output Power Capability
+K
+F https://www.onsemi.com/pub/Collateral/FAN5333B-D.pdf
+$ENDCMP
+#
+#End Doc Library

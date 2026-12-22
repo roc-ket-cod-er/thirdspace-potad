@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=TPS62200DBVT
+PartCategory=Integrated Circuit
+PackageCategory=SOT23 (5-Pin)
+PinCount=5
+Version=1.1
+Released=2020-02-25 14:40:31
+Downloaded=2026-12-04 19:35:54
+3D=Y

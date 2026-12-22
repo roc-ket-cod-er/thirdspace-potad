@@ -1,0 +1,3568 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "cc499d34-9113-4085-abff-1245a2362c00")
+	(paper "User" 2540 2540)
+	(lib_symbols
+		(symbol "Diode:1N4148"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N4148"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100V 0.15A standard switching diode, DO-35"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*DO?35*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1N4148_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1N4148_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 1898.65 581.66)
+		(end 1901.19 600.71)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "48ce3589-80bb-4940-8ad1-3510f04b6d4b")
+	)
+	(junction
+		(at 1917.7 641.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08d26483-4c76-49ea-8ff9-2cf90446df85")
+	)
+	(junction
+		(at 1917.7 549.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0994b900-8dd5-4d73-8c09-8c6d2896080a")
+	)
+	(junction
+		(at 1907.54 562.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f78661e-9a17-430d-8935-e6439adf0187")
+	)
+	(junction
+		(at 1920.24 539.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d48f6f3-5e64-4ebf-ad4b-be714106d8f9")
+	)
+	(junction
+		(at 1920.24 585.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f94bb3a-91e3-445c-a7db-bbc73117d812")
+	)
+	(junction
+		(at 1920.24 562.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21c3c9a4-7bd9-4ae5-8460-cd6277872fb3")
+	)
+	(junction
+		(at 1932.94 562.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f863c17-c4f2-4d38-962d-cfc9dc906f31")
+	)
+	(junction
+		(at 1930.4 549.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "339261e3-b4a6-4882-be54-db4549954f2f")
+	)
+	(junction
+		(at 1930.4 595.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "502e94ad-5a01-4498-b844-b7267f10d662")
+	)
+	(junction
+		(at 1932.94 539.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "565a1e56-9f11-461e-ba3d-0067ba63ed65")
+	)
+	(junction
+		(at 1930.4 641.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e709565-194a-440d-ac39-711997dcf3b6")
+	)
+	(junction
+		(at 1930.4 572.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78350964-fd58-4046-8cfc-5076d6df3875")
+	)
+	(junction
+		(at 1907.54 539.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a74b814c-851d-41e0-8772-3b8b6872ced7")
+	)
+	(junction
+		(at 1907.54 585.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1009334-d7f9-44fc-a5e3-9cf6e2f824c5")
+	)
+	(junction
+		(at 1917.7 595.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5f9f628-08a0-4d1f-9bbd-35492a892cb1")
+	)
+	(junction
+		(at 1932.94 585.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc1a85e3-88fe-4dc9-abc8-24a554b29872")
+	)
+	(junction
+		(at 1917.7 572.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed32f753-d3ef-4ce6-b825-97579711e4ca")
+	)
+	(junction
+		(at 1920.24 608.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef0af822-de9a-4f90-a224-4dda86893c40")
+	)
+	(wire
+		(pts
+			(xy 1920.24 527.05) (xy 1902.46 527.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "060c204e-a48e-4470-ba66-d74093eb5416")
+	)
+	(wire
+		(pts
+			(xy 1892.3 641.35) (xy 1894.84 641.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08be2b8e-8d4a-44e7-9f8d-01aa920857d0")
+	)
+	(wire
+		(pts
+			(xy 1907.54 562.61) (xy 1907.54 585.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dafcde1-22b5-48f3-82fe-16b32ef79601")
+	)
+	(wire
+		(pts
+			(xy 1892.3 595.63) (xy 1917.7 595.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15af1562-5242-4b80-bd20-1f599574538a")
+	)
+	(wire
+		(pts
+			(xy 1920.24 527.05) (xy 1920.24 539.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1814dc18-f983-427c-a587-62eae063e638")
+	)
+	(wire
+		(pts
+			(xy 1932.94 525.78) (xy 1932.94 539.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e087725-c2c6-45d0-a218-e14818482ad2")
+	)
+	(wire
+		(pts
+			(xy 1930.4 572.77) (xy 1943.1 572.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21f05f7b-b157-4c6a-876d-843b619f1d9e")
+	)
+	(wire
+		(pts
+			(xy 1930.4 562.61) (xy 1930.4 565.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23558b21-1532-488e-9391-2e98dd5ffb5c")
+	)
+	(wire
+		(pts
+			(xy 1907.54 539.75) (xy 1907.54 562.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23b21498-c190-4b47-96c6-de9b0de4937b")
+	)
+	(wire
+		(pts
+			(xy 1901.19 589.28) (xy 1898.65 589.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28af389e-99d0-42e4-841f-9bb18d1c20ab")
+	)
+	(wire
+		(pts
+			(xy 1893.57 594.36) (xy 1906.27 594.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a710b0d-33fc-4c1d-8c63-deb7cb482323")
+	)
+	(wire
+		(pts
+			(xy 1917.7 641.35) (xy 1930.4 641.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33eaa825-272b-41c5-aa20-70a00f0be124")
+	)
+	(wire
+		(pts
+			(xy 1894.84 549.91) (xy 1894.84 593.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c109883-1fe8-4831-9af0-5f2f6d82ef7f")
+	)
+	(wire
+		(pts
+			(xy 1907.54 585.47) (xy 1907.54 631.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dac517a-5e7a-46d4-9b61-f4d64919114e")
+	)
+	(wire
+		(pts
+			(xy 1894.84 593.09) (xy 1905 593.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e82ce9e-f2e4-48d6-a36f-9d05bc1bbe0a")
+	)
+	(wire
+		(pts
+			(xy 1894.84 598.17) (xy 1905 598.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41510eef-6c9f-4f25-9a1c-e88e95123876")
+	)
+	(wire
+		(pts
+			(xy 1906.27 572.77) (xy 1917.7 572.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46d6525f-c540-4ac1-be16-f28131f5b251")
+	)
+	(wire
+		(pts
+			(xy 1930.4 641.35) (xy 1943.1 641.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "485720b6-a650-4697-aec1-8b85e39eb2aa")
+	)
+	(wire
+		(pts
+			(xy 1930.4 595.63) (xy 1943.1 595.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d99f7f5-2543-48b9-8473-c2d01aace36d")
+	)
+	(wire
+		(pts
+			(xy 1932.94 525.78) (xy 1901.19 525.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50c5adf0-7555-4ffd-b75b-c7f61e0e6208")
+	)
+	(wire
+		(pts
+			(xy 1893.57 572.77) (xy 1893.57 594.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52f7b51f-382c-4b77-89be-e5f53ab1eb88")
+	)
+	(wire
+		(pts
+			(xy 1896.11 591.82) (xy 1896.11 521.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55d30fc2-00f4-41a5-8d3c-79e1c784caf6")
+	)
+	(wire
+		(pts
+			(xy 1917.7 539.75) (xy 1917.7 542.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6197dd1a-4145-46bc-b152-fe34be0eb61c")
+	)
+	(wire
+		(pts
+			(xy 1897.38 590.55) (xy 1897.38 524.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "633a03fd-f945-4de2-b16f-06df0950edf8")
+	)
+	(wire
+		(pts
+			(xy 1943.1 549.91) (xy 1930.4 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67ee5698-e56c-41e0-bd50-6ca62639651f")
+	)
+	(wire
+		(pts
+			(xy 1906.27 572.77) (xy 1906.27 594.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b38442f-d651-4025-8b6b-963c035b8ffd")
+	)
+	(wire
+		(pts
+			(xy 1903.73 528.32) (xy 1907.54 528.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733948ac-fd5c-4d60-979f-cce108ad58ac")
+	)
+	(wire
+		(pts
+			(xy 1943.1 585.47) (xy 1943.1 588.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c0e6ff6-6a3c-4c0f-bf9d-b9b31cee414a")
+	)
+	(wire
+		(pts
+			(xy 1943.1 562.61) (xy 1943.1 565.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d13f0c5-6a5e-4d2a-8828-56dd38cfab6b")
+	)
+	(wire
+		(pts
+			(xy 1943.1 631.19) (xy 1943.1 633.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eff173b-f929-4d29-8ca7-f5291dd7d5ef")
+	)
+	(wire
+		(pts
+			(xy 1932.94 585.47) (xy 1932.94 631.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "803fb4e5-9fb6-4188-90a0-72d9ac7a121e")
+	)
+	(wire
+		(pts
+			(xy 1906.27 596.9) (xy 1906.27 618.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87a93e20-f572-4317-850a-8205d0745155")
+	)
+	(wire
+		(pts
+			(xy 1930.4 585.47) (xy 1930.4 588.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a74f360-5a72-4b6a-a933-35795b28f094")
+	)
+	(wire
+		(pts
+			(xy 1932.94 539.75) (xy 1932.94 585.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bf8f287-66b0-4c1d-9782-15b2d3da8fa8")
+	)
+	(wire
+		(pts
+			(xy 1906.27 618.49) (xy 1930.4 618.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cd3269c-393c-4d92-91af-065868e89ef5")
+	)
+	(wire
+		(pts
+			(xy 1930.4 539.75) (xy 1930.4 542.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90101977-383c-48e0-80d2-f1ae5ac8001c")
+	)
+	(wire
+		(pts
+			(xy 1930.4 631.19) (xy 1930.4 633.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90561de9-2d3e-472a-80ec-ff33c8edfc22")
+	)
+	(wire
+		(pts
+			(xy 1902.46 527.05) (xy 1902.46 590.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ca1183-f812-4923-8f20-ab37e54d194c")
+	)
+	(wire
+		(pts
+			(xy 1905 549.91) (xy 1917.7 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9688e9d6-098b-45cc-899d-db19026f64be")
+	)
+	(wire
+		(pts
+			(xy 1903.73 528.32) (xy 1903.73 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97de9d98-0c40-4bd3-a96b-90aa06837c9d")
+	)
+	(wire
+		(pts
+			(xy 1905 549.91) (xy 1905 593.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "984a3fc2-048c-4868-b699-5fa92a1f9f4e")
+	)
+	(wire
+		(pts
+			(xy 1893.57 596.9) (xy 1906.27 596.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e6d4077-d40d-49e6-a39a-8384dba348cc")
+	)
+	(wire
+		(pts
+			(xy 1902.46 590.55) (xy 1897.38 590.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ff644d4-4b41-41d8-9f18-d6f56feccd6c")
+	)
+	(wire
+		(pts
+			(xy 1905 598.17) (xy 1905 641.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3dcc215-1bcc-4057-b103-fb1151c83296")
+	)
+	(wire
+		(pts
+			(xy 1894.84 641.35) (xy 1894.84 598.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe35868-4356-4998-85b8-918ab8e45b41")
+	)
+	(wire
+		(pts
+			(xy 1892.3 549.91) (xy 1894.84 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b006bae6-b978-486c-9d88-c0bdefb8bdda")
+	)
+	(wire
+		(pts
+			(xy 1892.3 572.77) (xy 1893.57 572.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb4b00d9-d766-4e90-a7a8-84c3c99a021f")
+	)
+	(wire
+		(pts
+			(xy 1898.65 589.28) (xy 1898.65 527.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc78fcad-79ed-4251-8c34-de56be13fa93")
+	)
+	(wire
+		(pts
+			(xy 1917.7 595.63) (xy 1930.4 595.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0ecf4a7-2969-48b6-9203-9bd71fef17a1")
+	)
+	(wire
+		(pts
+			(xy 1917.7 585.47) (xy 1917.7 588.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c802f8b1-e6d7-4ed6-b9db-4a1a6b13bb26")
+	)
+	(wire
+		(pts
+			(xy 1917.7 631.19) (xy 1917.7 633.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf1d93b0-7562-437c-9f78-66b5881fda48")
+	)
+	(wire
+		(pts
+			(xy 1920.24 608.33) (xy 1920.24 631.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6b437dd-ab01-4d40-b2d8-56cfcf53eede")
+	)
+	(wire
+		(pts
+			(xy 1930.4 608.33) (xy 1930.4 610.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6cd4c78-cb34-4085-af26-76a6225c28e7")
+	)
+	(wire
+		(pts
+			(xy 1920.24 539.75) (xy 1920.24 585.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d791d91e-5f56-4564-ad52-c167d164e16b")
+	)
+	(wire
+		(pts
+			(xy 1893.57 618.49) (xy 1893.57 596.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc239df5-fd0d-442a-83ca-79f55f27a4c6")
+	)
+	(wire
+		(pts
+			(xy 1917.7 562.61) (xy 1917.7 565.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc97a8ce-a38d-4567-b99c-0e186da04720")
+	)
+	(wire
+		(pts
+			(xy 1920.24 585.47) (xy 1920.24 608.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2d079a2-1fca-465d-903b-edcd9a928103")
+	)
+	(wire
+		(pts
+			(xy 1917.7 572.77) (xy 1930.4 572.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e52830cd-d300-4ff0-a918-81d6f34e6ec8")
+	)
+	(wire
+		(pts
+			(xy 1901.19 525.78) (xy 1901.19 589.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e73e64db-5512-4261-9dff-1fe8a394635a")
+	)
+	(wire
+		(pts
+			(xy 1905 641.35) (xy 1917.7 641.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea92b4b0-f032-41eb-acf6-721d35ae10b1")
+	)
+	(wire
+		(pts
+			(xy 1903.73 591.82) (xy 1896.11 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eae37aa9-a6b0-4f6f-a00a-f3cadb18d419")
+	)
+	(wire
+		(pts
+			(xy 1907.54 528.32) (xy 1907.54 539.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed25e969-08fa-4bf5-9a41-82254ef506b0")
+	)
+	(wire
+		(pts
+			(xy 1930.4 549.91) (xy 1917.7 549.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f14c5545-3a70-454c-abe5-96563203228f")
+	)
+	(wire
+		(pts
+			(xy 1943.1 539.75) (xy 1943.1 542.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f62c27be-b7c1-4486-b1dc-09934f7e6619")
+	)
+	(wire
+		(pts
+			(xy 1892.3 618.49) (xy 1893.57 618.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff27909c-52bb-4028-87f1-b9e2bf709442")
+	)
+	(label "col14"
+		(at 1898.65 527.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "478ac370-55ed-49a3-a24b-892724974904")
+	)
+	(label "RIBON CABLE thing"
+		(at 1894.84 580.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8dc0b10a-5662-471c-8659-526703447bbd")
+	)
+	(label "col12"
+		(at 1896.11 521.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9c4c672-938c-4c2f-b69b-274ef584bc96")
+	)
+	(label "col13"
+		(at 1897.38 524.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb866dc3-ec65-404e-92f6-5ff728a53ad3")
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1917.7 568.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "091515e1-148f-40a0-a664-f1580f3739f5")
+		(property "Reference" "D28"
+			(at 1920.24 567.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1920.24 570.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1917.7 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1917.7 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1917.7 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1917.7 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1917.7 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ceed3dd-9be2-4f35-aa12-911c49da9c23")
+		)
+		(pin "2"
+			(uuid "cf4ca8b0-686a-4979-9043-77de57bd5c8f")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1912.62 562.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14ee4e82-b6e8-4b01-99db-f5fd7e366b27")
+		(property "Reference" "SW28"
+			(at 1912.62 554.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "["
+			(at 1912.62 557.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1912.62 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1912.62 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1912.62 562.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e88dfdb1-9a01-45c8-8702-740c33bf55a7")
+		)
+		(pin "1"
+			(uuid "60984109-b05b-451a-a950-92e79a127eac")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1912.62 585.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b7d901d-8e8b-4ebc-846b-b98b5f95aa9c")
+		(property "Reference" "SW43"
+			(at 1912.62 577.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "\\"
+			(at 1912.62 580.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1912.62 580.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1912.62 580.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1912.62 585.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1410b120-1ff5-457b-ad15-b16d9f815b0c")
+		)
+		(pin "1"
+			(uuid "ff8a1378-3078-4b3d-aae2-4fd6cd13ddff")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1912.62 539.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e33e07e-e71d-48fc-83f2-b4567974d3ea")
+		(property "Reference" "SW13"
+			(at 1912.62 532.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "{"
+			(at 1912.62 534.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1912.62 534.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1912.62 534.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1912.62 539.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3e48c006-b928-4eff-a0b8-0601503c8abe")
+		)
+		(pin "1"
+			(uuid "5147624e-11a9-42a8-ad53-861702107ef3")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1938.02 539.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21e5687d-9727-4b36-81e4-6665fe952d9c")
+		(property "Reference" "SW15"
+			(at 1938.02 532.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "back"
+			(at 1938.02 534.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1938.02 534.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1938.02 534.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1938.02 539.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6df551d8-0d36-489d-9d73-fdc693b168ba")
+		)
+		(pin "1"
+			(uuid "effdd69c-1a18-4a79-a3cb-8b34266e208e")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1917.7 591.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "248b334b-2145-4654-93de-87ef53e8a058")
+		(property "Reference" "D43"
+			(at 1920.24 590.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1920.24 593.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1917.7 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1917.7 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1917.7 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1917.7 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1917.7 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba26833c-7a89-4e19-8108-6e94c17cf054")
+		)
+		(pin "2"
+			(uuid "4718bf93-e645-4639-8a1e-46bf14be1308")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1943.1 568.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2db333fb-fcae-4375-bac8-1009bf19c595")
+		(property "Reference" "D30"
+			(at 1945.64 567.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1945.64 570.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1943.1 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1943.1 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1943.1 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1943.1 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1943.1 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c04e132-a09d-4e20-b7df-cd04fec66831")
+		)
+		(pin "2"
+			(uuid "8fc38e90-6b10-4222-988b-c06e06ff7112")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1938.02 562.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46ad947f-6d26-4dd9-808b-9d868eacb0bb")
+		(property "Reference" "SW30"
+			(at 1938.02 554.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+"
+			(at 1938.02 557.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1938.02 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1938.02 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1938.02 562.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e5940405-fda9-4703-8f07-87ef53a9b9ba")
+		)
+		(pin "1"
+			(uuid "3b68e655-fc60-4632-ab98-f0bfa6efd650")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1925.32 608.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6112a3bb-2982-46a0-a716-0cf525fa87f7")
+		(property "Reference" "SW58"
+			(at 1925.32 600.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "up"
+			(at 1925.32 603.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1925.32 603.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1925.32 603.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1925.32 608.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e23aa911-040b-41b1-acd1-1dff132185e6")
+		)
+		(pin "1"
+			(uuid "6565238f-8d43-4a92-8aa5-85cb6547d9f1")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1930.4 614.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74f70e4e-e382-4f63-ad54-f15b95b974d8")
+		(property "Reference" "D58"
+			(at 1932.94 613.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1932.94 615.9499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1930.4 614.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1930.4 614.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1930.4 614.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1930.4 614.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1930.4 614.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c29d200d-a41f-4c11-a386-49136d86f401")
+		)
+		(pin "2"
+			(uuid "16b55953-2534-4b3c-87ea-d145ae3c4934")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1930.4 568.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f673a45-121a-409d-8e19-42882331374f")
+		(property "Reference" "D29"
+			(at 1932.94 567.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1932.94 570.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1930.4 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1930.4 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1930.4 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1930.4 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1930.4 568.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e950879d-d326-47cb-b445-bd2b90553ae6")
+		)
+		(pin "2"
+			(uuid "af22ac9f-8fe2-4947-b2ca-5eecb892efad")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1930.4 546.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94cc4a18-1f33-437e-b61e-46de176dcd57")
+		(property "Reference" "D14"
+			(at 1932.94 544.8299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1932.94 547.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1930.4 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1930.4 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1930.4 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1930.4 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1930.4 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6a5855c-ef13-4e8a-aa42-ec9ae8fd8feb")
+		)
+		(pin "2"
+			(uuid "54ce0947-5eeb-4f92-ada1-43dbf0ccdc48")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1925.32 631.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "96f27e68-46f0-4de8-ba48-e09aeef6337c")
+		(property "Reference" "SW72"
+			(at 1925.32 623.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "down"
+			(at 1925.32 626.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1925.32 626.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1925.32 626.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1925.32 631.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d96c9d24-0deb-417c-9fc4-5e17bfa1037d")
+		)
+		(pin "1"
+			(uuid "e559f111-c654-4732-b5c6-b81120cafe60")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1917.7 546.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9940fcea-6235-410d-a0ab-f6466a00e986")
+		(property "Reference" "D13"
+			(at 1920.24 544.8299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1920.24 547.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1917.7 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1917.7 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1917.7 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1917.7 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1917.7 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0c39315-c379-489b-b696-fd7b3ad34afd")
+		)
+		(pin "2"
+			(uuid "41637ada-e9ae-41be-8abe-8820547bd3c7")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1912.62 631.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c4635f5a-fccb-4a26-9296-16160e788aa2")
+		(property "Reference" "SW71"
+			(at 1912.62 623.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "left"
+			(at 1912.62 626.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1912.62 626.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1912.62 626.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1912.62 631.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "007b712a-6f71-465e-8f33-865a7752beca")
+		)
+		(pin "1"
+			(uuid "2b7aa93f-f4ea-4309-b818-55d01fab69d3")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1930.4 591.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7a68fdd-f81d-466c-aa96-05dc7af2efe6")
+		(property "Reference" "D44"
+			(at 1932.94 590.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1932.94 593.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1930.4 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1930.4 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1930.4 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1930.4 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1930.4 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30ecc856-4b35-487f-a815-0ae21d89e065")
+		)
+		(pin "2"
+			(uuid "2fdaaad7-d125-405a-9bb1-91b05edb6b8b")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1938.02 631.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c829a6ed-87ec-4b13-81cc-6af7ee2503a6")
+		(property "Reference" "SW73"
+			(at 1938.02 623.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "right"
+			(at 1938.02 626.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1938.02 626.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1938.02 626.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1938.02 631.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3e01c801-cedb-4f83-bcba-147510b2148d")
+		)
+		(pin "1"
+			(uuid "9954b31b-4ffe-4d7d-996b-b400f586b2ac")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1925.32 585.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfe9e19b-9f07-45aa-90f5-dbc5efe12294")
+		(property "Reference" "SW44"
+			(at 1925.32 577.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 1925.32 580.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1925.32 580.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1925.32 580.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1925.32 585.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f0b70efc-f40d-4318-ae31-4273b600adad")
+		)
+		(pin "1"
+			(uuid "6d38b547-1f3f-465e-82aa-3753dc3466a2")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1917.7 637.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e666c6a4-7a5f-4219-8660-981f7f96c9a7")
+		(property "Reference" "D71"
+			(at 1920.24 636.2699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1920.24 638.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1917.7 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1917.7 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1917.7 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1917.7 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1917.7 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d81b26ab-d2ef-4450-82ff-188da71df513")
+		)
+		(pin "2"
+			(uuid "3efb85f5-3689-4d02-ac0c-42ef9802b7ca")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1925.32 539.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1b518cf-4d65-4118-a4e6-7ccf463d6e07")
+		(property "Reference" "SW14"
+			(at 1925.32 532.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "}"
+			(at 1925.32 534.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1925.32 534.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1925.32 534.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1925.32 539.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9bb650da-1e70-4953-9c2f-54891edefeb4")
+		)
+		(pin "1"
+			(uuid "919fa8c1-c052-4346-8311-5728656bebe2")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1943.1 591.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3e84815-f884-4779-9bcf-f91ec279458a")
+		(property "Reference" "D45"
+			(at 1945.64 590.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1945.64 593.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1943.1 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1943.1 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1943.1 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1943.1 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1943.1 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b291a64-20ca-403f-b2ba-bbf0ddd84d5e")
+		)
+		(pin "2"
+			(uuid "82e25610-1b41-4434-9e4a-60cbbbe6c2a9")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1930.4 637.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4a86512-aacb-4ebf-9411-a6893d683d57")
+		(property "Reference" "D72"
+			(at 1932.94 636.2699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1932.94 638.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1930.4 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1930.4 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1930.4 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1930.4 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1930.4 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af78e263-1906-4b98-9fbe-41cdc456ed4a")
+		)
+		(pin "2"
+			(uuid "c14b6043-c436-4538-a71f-209ded5f9dae")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1925.32 562.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f52dbde7-b7d1-4f93-b663-01655913de43")
+		(property "Reference" "SW29"
+			(at 1925.32 554.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "]"
+			(at 1925.32 557.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1925.32 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1925.32 557.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1925.32 562.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b5aed8b6-3043-4c37-8467-c0202284862c")
+		)
+		(pin "1"
+			(uuid "ccd49f3f-477f-47bd-8428-56cee91a8b4a")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 1938.02 585.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f7e8b17e-c85e-40be-80ec-c371bcc52b65")
+		(property "Reference" "SW45"
+			(at 1938.02 577.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-"
+			(at 1938.02 580.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
+			(at 1938.02 580.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1938.02 580.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 1938.02 585.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a3693377-0c9d-4fbd-9f52-e7720d7bb35a")
+		)
+		(pin "1"
+			(uuid "755b7acf-cb17-4aec-aa96-94c451d13f7e")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "SW45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1943.1 637.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9a1bbc8-63ee-404c-adaf-ee3bcdc534c2")
+		(property "Reference" "D73"
+			(at 1945.64 636.2699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1945.64 638.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1943.1 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1943.1 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1943.1 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1943.1 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1943.1 637.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c6626f0-6ff7-48e1-9e4d-531c3fcd0be2")
+		)
+		(pin "2"
+			(uuid "968eef1f-9b41-48a3-a12e-0c0d523c4214")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 1943.1 546.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd40085f-de6c-43e0-aef7-4141d71fc4c6")
+		(property "Reference" "D15"
+			(at 1945.64 544.8299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 1945.64 547.3699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 1943.1 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 1943.1 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 1943.1 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 1943.1 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 1943.1 546.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "024dbb29-8a8b-412c-ac15-6d5b6428e856")
+		)
+		(pin "2"
+			(uuid "b5924a65-e1bc-48e1-b64c-de0cfc5c1b65")
+		)
+		(instances
+			(project "kb-right"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

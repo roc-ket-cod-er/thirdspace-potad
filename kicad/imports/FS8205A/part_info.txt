@@ -1,0 +1,9 @@
+Manufacturer=TECH PUBLIC
+PartNumber=FS8205A
+PartCategory=MOSFET (N-Channel)
+PackageCategory=SOT23 (6-Pin)
+PinCount=6
+Version=1.1
+Released=2023-04-16 10:32:40
+Downloaded=2026-12-04 18:29:22
+3D=Y

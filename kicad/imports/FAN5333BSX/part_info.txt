@@ -1,0 +1,9 @@
+Manufacturer=onsemi
+PartNumber=FAN5333BSX
+PartCategory=Integrated Circuit
+PackageCategory=SOT23 (5-Pin)
+PinCount=5
+Version=4.1
+Released=2018-07-31 07:27:22
+Downloaded=2026-12-05 08:38:49
+3D=Y
