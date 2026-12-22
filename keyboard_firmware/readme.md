@@ -12,7 +12,7 @@ the keyboard has its own little brain (an rp2040 on the middle board), and it ta
 
 so there are two parts:
 
-* `keyboard/` runs on the rp2040. it scans all 73 keys and tells the h616 which ones are pressed
+* `keyboard/` runs on the rp2040. it scans all 70 keys and tells the h616 which ones are pressed
 * `linux/` runs on the h616. it turns those presses into a normal linux keyboard, so nvim and everything else just works
 
 the key layout lives on the linux side, so you can change keys without reflashing the rp2040
