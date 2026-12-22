@@ -35617,6 +35617,12 @@
 		(uuid "22398485-789e-4884-9156-20f6dcd72335")
 	)
 	(junction
+		(at 858.52 1000.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "229d989f-8238-4b39-8bfa-71b5217a60d7")
+	)
+	(junction
 		(at 1065.53 1118.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -36155,6 +36161,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "61b6abfa-5c7e-4aff-a1b8-8078562e3530")
+	)
+	(junction
+		(at 853.44 1000.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63ddfb47-77ad-4f28-8364-68798992aa04")
 	)
 	(junction
 		(at 527.05 862.33)
@@ -37379,6 +37391,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f55de3d2-1e22-4a29-abf9-6a739fff5535")
+	)
+	(junction
+		(at 854.71 998.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5862b60-d13a-4636-94b0-bb7af8d0dae0")
 	)
 	(junction
 		(at 915.67 1191.26)
@@ -39754,6 +39772,16 @@
 			(type default)
 		)
 		(uuid "222b235a-b56b-41b2-acbe-25734369c969")
+	)
+	(wire
+		(pts
+			(xy 853.44 1000.76) (xy 858.52 1000.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "226e3eb2-2300-4439-b562-7826c73449f0")
 	)
 	(wire
 		(pts
@@ -45197,6 +45225,16 @@
 	)
 	(wire
 		(pts
+			(xy 858.52 999.49) (xy 858.52 1000.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c66e9cb-177a-4d2b-91ab-15fa75e2866d")
+	)
+	(wire
+		(pts
 			(xy 742.95 1071.88) (xy 858.52 1071.88)
 		)
 		(stroke
@@ -45887,6 +45925,16 @@
 	)
 	(wire
 		(pts
+			(xy 850.9 1000.76) (xy 853.44 1000.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98b3510c-4d6b-4e82-9d9b-fc785e54adeb")
+	)
+	(wire
+		(pts
 			(xy 673.1 958.85) (xy 789.94 958.85)
 		)
 		(stroke
@@ -45934,6 +45982,16 @@
 			(type default)
 		)
 		(uuid "9b56ad3f-9bb5-4f24-afd2-006158bbdd0a")
+	)
+	(wire
+		(pts
+			(xy 854.71 998.22) (xy 858.52 998.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b8df36c-f155-4f6f-992d-66bf4e1efb0b")
 	)
 	(wire
 		(pts
@@ -47024,6 +47082,16 @@
 			(type solid)
 		)
 		(uuid "af8d581e-0f1a-403f-be58-842c77e8d706")
+	)
+	(wire
+		(pts
+			(xy 850.9 998.22) (xy 854.71 998.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b01f7d06-dd01-4dba-a991-e59b44909fb7")
 	)
 	(wire
 		(pts
@@ -52401,30 +52469,6 @@
 			)
 		)
 	)
-	(global_label "PH"
-		(shape input)
-		(at 858.52 998.22 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "28b85466-b4bc-479f-ae35-b995fe90b080")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 853.66 998.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "PI"
 		(shape input)
 		(at 858.52 1023.62 180)
@@ -52566,6 +52610,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "ribbon cabble"
+		(shape input)
+		(at 850.9 1000.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e0ef744-fc79-420f-8449-f69d40319e95")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 846.04 1000.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -54873,6 +54941,30 @@
 			)
 		)
 	)
+	(global_label "ribbon cabble"
+		(shape input)
+		(at 850.9 998.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ab777023-ea1a-409d-b97b-4527d3d929df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 846.04 998.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SA1"
 		(shape input)
 		(at 902.97 1150.62 0)
@@ -56166,30 +56258,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "PH"
-		(shape input)
-		(at 858.52 1000.76 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f766c7ac-c0f9-4f16-b439-479ab57dcf7a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 853.66 1000.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -67995,6 +68063,85 @@
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "X3")
 					(unit 11)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 854.71 990.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d35e30a-1aef-428c-b6be-d6cc521c1288")
+		(property "Reference" "#PWR0308"
+			(at 858.52 990.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 850.9 990.5999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 854.71 990.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 854.71 990.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 854.71 990.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa4304cb-5cbf-4236-a6f9-9c2bc7d61136")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0308")
+					(unit 1)
 				)
 			)
 		)
@@ -86278,6 +86425,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 854.71 994.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78377085-0e87-4c61-b253-0756397e834f")
+		(property "Reference" "R51"
+			(at 852.678 993.902 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "240Ω 1%"
+			(at 853.44 994.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 855.726 994.664 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 854.71 994.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 854.71 994.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67abca14-b9f8-4214-ba48-1efe0fdae812")
+		)
+		(pin "2"
+			(uuid "25ad6b43-d1a8-4f13-9efd-444314b1f561")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Adafruit TFP401 to 40pin TFT-eagle-import:GND")
 		(at 260.35 887.73 0)
 		(unit 1)
@@ -87743,6 +87970,86 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR0154")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 853.44 1004.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81046894-12ea-47cb-8116-227ef8d6fe48")
+		(property "Reference" "R52"
+			(at 851.662 1004.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "240Ω 1%"
+			(at 852.17 1004.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 854.456 1004.824 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 853.44 1004.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 853.44 1004.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9868c1c-a8df-418d-b222-8233578aca96")
+		)
+		(pin "2"
+			(uuid "04ffe57b-b98f-4db1-8625-8cefa05a6ccd")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -94052,7 +94359,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9774b1d9-deaf-4b16-b98e-109e4d0e541a")
 		(property "Reference" "#PWR0129"
 			(at 852.17 1005.84 0)
@@ -94066,7 +94372,7 @@
 			)
 		)
 		(property "Value" "GND1"
-			(at 854.71 1005.8399 90)
+			(at 860.298 1007.872 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -100897,6 +101203,85 @@
 			(project "main"
 				(path "/cc499d34-9113-4085-abff-1245a2362c00"
 					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 853.44 1008.38 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae76841f-c0ce-40d3-b048-57e4dbd373a1")
+		(property "Reference" "#PWR0307"
+			(at 857.25 1008.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3v"
+			(at 849.63 1008.3799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 853.44 1008.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 853.44 1008.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 853.44 1008.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5d4029c-f707-455d-843e-ed85973b796f")
+		)
+		(instances
+			(project "main"
+				(path "/cc499d34-9113-4085-abff-1245a2362c00"
+					(reference "#PWR0307")
 					(unit 1)
 				)
 			)
