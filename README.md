@@ -107,7 +107,7 @@ The following hardware is on the SBC.
 * The Allwinner H616 CPU
 * 4GB LPDDR4X SDRAM (the Samsung K4UBE3D4AB-MGCL)
 * A 16 cm x 8 cm touchscreen OLED
-* A 32GB onboard eMMC (the Samsung KLMAG1JETD-B041)
+* A 32GB onboard eMMC (the Samsung KLMBG2JETD-B041)
 
 Alongside the SBC's computational hardware is also:
 * An SD Card slot
