@@ -37317,7 +37317,7 @@
 	(footprint "Connector_FFC-FPC:Hirose_FH12-8S-0.5SH_1x08-1MP_P0.50mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "afafff7f-6168-4f3b-b1a3-43655870813d")
-		(at 4.65 47.3 90)
+		(at 4.2 47.25 90)
 		(descr "Hirose FH12, FFC/FPC connector, FH12-8S-0.5SH, 8 Pins per row (https://www.hirose.com/product/en/products/FH12/FH12-24S-0.5SH(55)/)")
 		(tags "connector Hirose FH12 horizontal")
 		(property "Reference" "REF**"
@@ -47776,6 +47776,14 @@
 		(uuid "d13a2217-f781-44f9-b4ca-e163b3fabce8")
 	)
 	(segment
+		(start 6.6 18.94)
+		(end 6.6 17)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "XOUT")
+		(uuid "cdca2102-e6bc-40d3-a876-ad53d195839f")
+	)
+	(segment
 		(start 22 8.36)
 		(end 20.405 9.955)
 		(width 0.2)
@@ -48694,14 +48702,6 @@
 		(layer "B.Cu")
 		(net "/col1")
 		(uuid "f7932cb4-0a7a-4e99-81d1-80ad288d45b8")
-	)
-	(segment
-		(start 6.6 18.94)
-		(end 6.6 17)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "XOUT")
-		(uuid "cdca2102-e6bc-40d3-a876-ad53d195839f")
 	)
 	(segment
 		(start 85.69 66.69)
