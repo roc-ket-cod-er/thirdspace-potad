@@ -5,7 +5,7 @@
 #include <stdint.h>
 
 // ---- Key matrix -----------------------------------------------------------
-// 5 rows x 15 columns, 73 keys. Diodes are 1N4148 with the cathode on the
+// 5 rows x 15 columns, 70 keys. Diodes are 1N4148 with the cathode on the
 // row (COL2ROW): the scanner drives one row low and reads the columns, which
 // are pulled up.
 #define MATRIX_ROWS 5

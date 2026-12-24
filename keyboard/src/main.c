@@ -2,7 +2,7 @@
 //
 // Scans the 5x15 key matrix and serves the debounced state to the H616 over
 // I2C. Key codes and layers are handled on the Linux side
-// (firmware/linux/potad-kbd.cpp), so this firmware never needs reflashing to
+// (keyboard_firmware/linux/potad-kbd.cpp), so this firmware never needs reflashing to
 // change the keymap.
 
 #include <stdio.h>

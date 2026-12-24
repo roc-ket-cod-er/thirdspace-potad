@@ -4,7 +4,7 @@ C55 - 1nf<br>
 C3 - 20nF<br>
 C4 - 30nF<br>
 C5 - 50nF<br>
-C[6-37,56-125]- 0.1uF<br>
+C[6-37,56-129]- 0.1uF<br>
 C[38-39]- 1uF<br>
 C[40-42] - 4.7uF<br>
 C[43-52] - 10uF(polerized)<br>

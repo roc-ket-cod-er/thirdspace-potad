@@ -1,6 +1,6 @@
 // potad-kbd: turns the potad keyboard's I2C reports into Linux key presses.
 //
-// The RP2040 on the keyboard (firmware/keyboard) serves the debounced key
+// The RP2040 on the keyboard (keyboard_firmware/keyboard) serves the debounced key
 // matrix over I2C. This daemon polls it through /dev/i2c-N, applies the
 // keymap below (including the Fn layer), and creates a normal keyboard
 // through /dev/uinput, so the console, neovim and everything else just see
@@ -33,7 +33,7 @@ namespace {
 constexpr int ROWS = 5;
 constexpr int COLS = 15;
 
-// Register map, must match firmware/keyboard/src/config.h.
+// Register map, must match keyboard_firmware/keyboard/src/config.h.
 constexpr uint8_t REG_ID = 0x00;
 constexpr uint8_t REG_SEQ = 0x0C;
 constexpr uint8_t REG_COUNT = 0x0D;
@@ -48,6 +48,10 @@ constexpr uint16_t ___ = 0xFFFE; // Fn layer: same as base layer
 
 // Base layer, in matrix order (row 0..4, col 0..14). Legends from the
 // schematic. Row 3 has no switch at col 12 or col 14.
+//
+// Row 4 has no switch at col 9 or col 10. The space bar is on col 7 in the
+// schematic but on col 8 on the PCB, so both are space. The fn key was removed
+// from the board, so the super key is fn.
 const uint16_t BASE[ROWS][COLS] = {
     {KEY_F1, KEY_F2, KEY_1, KEY_2, KEY_3, KEY_4, KEY_5, KEY_6, KEY_7, KEY_8, KEY_9, KEY_0,
      KEY_LEFTBRACE /* "{" */, KEY_RIGHTBRACE /* "}" */, KEY_BACKSPACE},
@@ -57,11 +61,11 @@ const uint16_t BASE[ROWS][COLS] = {
      KEY_SEMICOLON, KEY_BACKSLASH, KEY_GRAVE /* "~" */, KEY_MINUS},
     {KEY_F7, KEY_F8, KEY_Z, KEY_X, KEY_C, KEY_V, KEY_B, KEY_N, KEY_M, KEY_COMMA, KEY_DOT,
      KEY_SLASH, NO, KEY_UP, NO},
-    {KEY_F9, KEY_F10, KEY_TAB, KEY_LEFTSHIFT, KEY_LEFTCTRL, KEY_LEFTMETA, KEY_LEFTALT,
-     KEY_SPACE, KEY_RIGHTALT, FN, KEY_RIGHTCTRL, KEY_RIGHTSHIFT, KEY_LEFT, KEY_DOWN, KEY_RIGHT},
+    {KEY_F9, KEY_F10, KEY_TAB, KEY_LEFTSHIFT, KEY_LEFTCTRL, FN /* "super" */, KEY_LEFTALT,
+     KEY_SPACE, KEY_SPACE, NO, NO, KEY_RIGHTSHIFT, KEY_LEFT, KEY_DOWN, KEY_RIGHT},
 };
 
-// Fn layer (hold fn). The board has no Enter, Esc, quote or Delete key, so
+// Fn layer (hold super). The board has no Enter, Esc, quote or Delete key, so
 // they live here.
 const uint16_t FN_LAYER[ROWS][COLS] = {
     {KEY_F11, KEY_F12, KEY_F1, KEY_F2, KEY_F3, KEY_F4, KEY_F5, KEY_F6, KEY_F7, KEY_F8, KEY_F9,
@@ -70,7 +74,7 @@ const uint16_t FN_LAYER[ROWS][COLS] = {
     {___, ___, ___, ___, ___, ___, ___, ___, ___, ___, ___, KEY_APOSTROPHE, ___, ___, ___},
     {___, ___, ___, ___, KEY_CAPSLOCK, ___, ___, ___, KEY_MUTE, KEY_VOLUMEDOWN, KEY_VOLUMEUP,
      KEY_ENTER, NO, KEY_PAGEUP, NO},
-    {___, ___, KEY_ESC, ___, ___, ___, ___, KEY_ENTER, ___, FN, ___, ___, KEY_HOME,
+    {___, ___, KEY_ESC, ___, ___, FN, ___, KEY_ENTER, KEY_ENTER, NO, NO, ___, KEY_HOME,
      KEY_PAGEDOWN, KEY_END},
 };
 
